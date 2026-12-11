@@ -1,0 +1,2295 @@
+
+/* VAISHNAVI & SANDEEP — WEDDING WEBSITE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #F5F0E7;
+    color: #514A40;
+    font-family: Georgia, serif;
+}
+
+/* OPENING SECTION */
+
+
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #222;
+    animation: fadeIn 1.8s ease;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.38);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center 35%;
+    filter: grayscale(100%);
+    border: none;
+    outline: none;
+    box-shadow: none;
+    margin: 0;
+    z-index: 0;
+}
+
+.hero > :not(.hero-photo) {
+    position: relative;
+    z-index: 2;
+}
+
+.hero .eyebrow {
+    color: #F5F0E7;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+}
+
+.hero .wedding-date {
+    color: #F0D8A9;
+}
+
+.hero .explore-link {
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+ 
+
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #A18A68;
+    margin-bottom: 28px;
+}
+
+.hero-photo {
+    width: min(330px, 85vw);
+    height: 420px;
+    object-fit: cover;
+    object-position: center 35%;
+    filter: grayscale(100%);
+    border: 8px solid #FFFFFF;
+    outline: 1px solid #D5C6A7;
+    box-shadow: 0 15px 45px rgba(70, 60, 45, 0.12);
+    margin-bottom: 32px;
+    animation: fadeIn 2.2s ease;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 58px);
+    font-weight: normal;
+    color: #514A40;
+    margin: 0 0 18px;
+}
+
+.wedding-date {
+    font-family: Arial, sans-serif;
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #A77B38;
+    margin: 12px 0 35px;
+}
+
+.explore-link {
+    text-decoration: none;
+    color: #514A40;
+    border: 1px solid #B99B6C;
+    padding: 13px 35px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    transition: all 0.4s ease;
+}
+
+.explore-link:hover {
+    background: #DCE4D7;
+}
+
+/* STORY SECTION */
+
+#story {
+    min-height: 65vh;
+    padding: 100px 25px;
+    text-align: center;
+    background: #EDE5D5;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: normal;
+    color: #6B2632;
+}
+
+/* SUBTLE ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .hero-photo { 
+        height: 380px;
+    }
+}
+
+/* HOMEPAGE LAYOUT CORRECTION */
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+    filter: grayscale(100%);
+    z-index: 0;
+}
+
+.hero > :not(.hero-photo) {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    color: white;
+}
+
+.hero .eyebrow {
+    color: white;
+}
+
+.hero .wedding-date {
+    color: #F0D8A9;
+}
+
+.hero .explore-link {
+    color: white;
+    border-color: white;
+}
+
+#story {
+    min-height: 70vh;
+}
+
+/* Full-screen cinematic wedding opening */
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #25221f;
+}
+
+.hero-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+    filter: brightness(0.72);
+    z-index: 0;
+}
+
+.hero h1,
+.hero .eyebrow,
+.hero .wedding-date,
+.hero .explore-link {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+/* Hero typography */
+
+.hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero .eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 22px;
+    color: #F3EBDD;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 7vw, 88px);
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin: 12px 0;
+    color: #FFFFFF;
+}
+
+.hero .wedding-date {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #F0DDBB;
+    margin-top: 18px;
+}
+
+.hero .explore-link {
+    margin-top: 28px;
+    padding: 13px 32px;
+    border: 1px solid rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.hero .explore-link:hover {
+    background: rgba(255,255,255,0.15);
+}
+/* STORY SECTION */
+
+.story-section {
+    background: #F5F0E7;
+    min-height: 90vh;
+    padding: 110px 10%;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.story-heading {
+    max-width: 460px;
+}
+
+.section-label {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #A18A68;
+    margin-bottom: 28px;
+}
+
+.story-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 4.5vw, 62px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #514A40;
+    margin: 0 0 28px;
+}
+
+.story-intro {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #777064;
+    max-width: 390px;
+}
+
+.story-image img {
+    display: block;
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    object-position: center 0%;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 768px) {
+    .story-section {
+        grid-template-columns: 1fr;
+        padding: 75px 8%;
+        gap: 35px;
+    }
+
+    .story-image img {
+        height: 420px;
+    }
+}
+/* CINEMATIC EXIT TRANSITION */
+
+.hero {
+    transition: opacity 0.8s ease, transform 1s ease;
+}
+
+.hero.hero-exit {
+    opacity: 0;
+    transform: scale(1.025);
+    pointer-events: none;
+}
+/* CINEMATIC SCROLL REVEALS */
+
+.story-heading,
+.story-image {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.story-heading.revealed,
+.story-image.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* WEDDING COUNTDOWN */
+
+.countdown-section {
+    min-height: 65vh;
+    padding: 100px 8%;
+    background: #EAE3D5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.countdown-section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 400;
+    color: #514A40;
+    margin: 12px 0;
+}
+
+.countdown-date {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #A18A68;
+    margin: 18px 0 55px;
+}
+
+.countdown-grid {
+    display: flex;
+    justify-content: center;
+    gap: clamp(30px, 7vw, 90px);
+    flex-wrap: wrap;
+}
+
+.countdown-item span {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 400;
+    color: #514A40;
+    font-variant-numeric: tabular-nums;
+}
+
+.countdown-item p {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #A18A68;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .countdown-grid {
+        gap: 35px;
+    }
+}
+
+/* WEDDING CELEBRATIONS */
+
+.events-section {
+    background: #f5f0e7;
+    padding: 130px 8% 145px;
+    text-align: center;
+    position: relative;
+}
+
+.events-heading {
+    max-width: 720px;
+    margin: 0 auto 75px;
+}
+
+.events-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 400;
+    color: #514a40;
+    margin: 20px 0;
+}
+
+.events-intro {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #777064;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid #c9b99e;
+    border-bottom: 1px solid #c9b99e;
+}
+
+.event-card {
+    padding: 55px 30px 60px;
+    position: relative;
+    transition: background 0.4s ease, transform 0.4s ease;
+}
+
+.event-card + .event-card {
+    border-left: 1px solid #c9b99e;
+}
+
+.event-card:hover {
+    background: rgba(255, 255, 255, 0.38);
+    transform: translateY(-5px);
+}
+
+.event-number {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #a18a66;
+    margin-bottom: 30px;
+}
+
+.event-card h3 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #514a40;
+    margin: 0 0 18px;
+}
+
+.event-detail {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #777064;
+    margin-bottom: 25px;
+}
+
+.event-card span {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a18a66;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .events-section {
+        padding: 85px 7%;
+    }
+
+    .events-heading {
+        margin-bottom: 45px;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-card + .event-card {
+        border-left: none;
+        border-top: 1px solid #c9b99e;
+    }
+
+    .event-card {
+        padding: 40px 20px;
+    }
+}
+
+/* CINEMATIC WEDDING GALLERY */
+
+.gallery-section {
+    background: #eee7da;
+    padding: 125px 8% 75px;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin: 0 auto 70px;
+}
+
+.gallery-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 66px);
+    font-weight: 400;
+    color: #514a40;
+    margin: 20px 0;
+}
+
+.gallery-intro {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #777064;
+}
+
+
+.gallery-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    column-count: 2;
+    column-gap: 18px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    position: relative;
+    background: transparent;
+    cursor: pointer;
+    break-inside: avoid;
+    margin-bottom: 18px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    transition: transform 0.8s cubic-bezier(.2,.7,.2,1),
+                filter 0.8s ease;
+}
+
+/* Keep the existing hover effect */
+.gallery-item:hover img {
+    transform: scale(1.025);
+    filter: brightness(0.92);
+}
+
+
+@media (max-width: 768px) {
+    .gallery-section {
+        padding: 85px 6%;
+    }
+
+    .gallery-heading {
+        margin-bottom: 45px;
+    }
+
+    .gallery-grid {
+
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 380px 220px 250px;
+        gap: 10px;
+    }
+
+    .gallery-large {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .gallery-wide {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    .gallery-large {
+        height: 380px;
+    }
+}
+
+/* FULL SCREEN PHOTO VIEWER */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(20, 18, 16, 0.96);
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 88%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.3);
+}
+
+.lightbox button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    color: #f5eee3;
+    cursor: pointer;
+    font-size: 32px;
+    padding: 15px;
+}
+
+.lightbox-close {
+    top: 20px;
+    right: 30px;
+    font-size: 42px !important;
+}
+
+.lightbox-prev {
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.lightbox-next {
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 600px) {
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .lightbox-prev {
+        left: 0;
+    }
+
+    .lightbox-next {
+        right: 0;
+    }
+}
+
+
+/* BRIDE OR GROOM GAME */
+
+.game-section {
+    background: #f5f0e7;
+    padding: 120px 8%;
+    text-align: center;
+    min-height: 75vh;
+}
+
+.game-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.game-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: normal;
+    color: #39352f;
+    margin: 15px 0;
+}
+
+.game-heading > p:last-child {
+    color: #777064;
+    font-size: 16px;
+}
+
+.game-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 65px 45px;
+    background: #ebe3d6;
+    border: 1px solid #c9b99e;
+}
+
+#question-number {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #897653;
+    margin-bottom: 35px;
+}
+
+#game-question {
+    font-family: Georgia, serif;
+    font-size: clamp(23px, 3vw, 34px);
+    line-height: 1.5;
+    font-weight: normal;
+    color: #39352f;
+    margin-bottom: 45px;
+}
+
+.game-choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.game-choice {
+    min-width: 190px;
+    padding: 18px 30px;
+    background: transparent;
+    border: 1px solid #9c8968;
+    color: #514633;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.game-choice:hover {
+    background: #8b795c;
+    color: #fff;
+}
+
+#game-feedback {
+    min-height: 25px;
+    margin-top: 30px;
+    color: #75664d;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+.next-question {
+    margin-top: 15px;
+    padding: 14px 25px;
+    background: #39352f;
+    color: #fff;
+    border: none;
+    letter-spacing: 2px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.next-question:hover {
+    background: #75664d;
+}
+
+@media (max-width: 600px) {
+    .game-card {
+        padding: 45px 20px;
+    }
+
+    .game-choice {
+        width: 100%;
+    }
+}
+
+
+/* =================================
+   WEDDING ROAST ROOM — PARTY MODE
+================================= */
+
+.game-section {
+    background: linear-gradient(135deg, #241633, #392052, #202b55);
+    color: #ffffff;
+    padding: 110px 6%;
+    position: relative;
+    overflow: hidden;
+}
+
+.game-section::before {
+    content: "✦";
+    position: absolute;
+    top: 8%;
+    left: 8%;
+    color: #ffd166;
+    font-size: 90px;
+    opacity: 0.35;
+    animation: partyFloat 4s ease-in-out infinite;
+}
+
+.game-section::after {
+    content: "✧";
+    position: absolute;
+    right: 8%;
+    bottom: 8%;
+    color: #ff70a6;
+    font-size: 110px;
+    opacity: 0.45;
+    animation: partyFloat 5s ease-in-out infinite reverse;
+}
+
+.game-heading,
+.game-card {
+    position: relative;
+    z-index: 1;
+}
+
+.game-heading h2 {
+    color: #ffffff;
+    text-shadow: 0 0 25px rgba(255, 112, 166, 0.4);
+}
+
+.game-heading > p:last-child {
+    color: #e4d8f2;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 28px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+    transition: transform 0.35s ease;
+}
+
+#question-number {
+    color: #ffd166;
+    font-weight: bold;
+}
+
+#game-question {
+    color: #ffffff;
+}
+
+.game-choice {
+    border: none;
+    border-radius: 16px;
+    color: #ffffff;
+    font-weight: bold;
+    min-height: 65px;
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.2);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#vaishnavi-choice {
+    background: linear-gradient(135deg, #ff4f9a, #b83dba);
+}
+
+#sandeep-choice {
+    background: linear-gradient(135deg, #3989ff, #5150c9);
+}
+
+.game-choice:hover:not(:disabled) {
+    transform: translateY(-7px) scale(1.05);
+    box-shadow: 0 14px 25px rgba(0, 0, 0, 0.25);
+}
+
+.game-choice:disabled {
+    opacity: 0.65;
+    cursor: default;
+}
+
+#game-feedback {
+    color: #ffd166;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.next-question {
+    background: linear-gradient(135deg, #ffd166, #ff9f43);
+    color: #302044;
+    border-radius: 30px;
+    padding: 16px 32px;
+    font-weight: bold;
+    box-shadow: 0 7px 0 #b56c28;
+    transition: transform 0.2s ease;
+}
+
+.next-question:hover {
+    background: #ffe29a;
+    transform: translateY(-4px);
+}
+
+@keyframes partyFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-22px) rotate(15deg); }
+}
+
+@media (max-width: 600px) {
+    .game-section {
+        padding: 85px 5%;
+    }
+
+    .game-choice {
+        width: 100%;
+    }
+}
+/* PARTY GAME PROGRESS BAR */
+
+.game-progress {
+    width: 100%;
+    max-width: 500px;
+    height: 13px;
+    margin: 0 auto 40px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.game-progress-fill {
+    width: 5%;
+    height: 100%;
+    border-radius: 30px;
+    background: linear-gradient(
+        90deg,
+        #ff4f9a,
+        #ffd166,
+        #55d6ff,
+        #a78bfa
+    );
+    box-shadow: 0 0 15px rgba(255,209,102,0.7);
+    transition: width 0.65s cubic-bezier(.2,.8,.2,1);
+}
+
+/* QUESTION TRANSITION EFFECTS */
+
+.game-card.question-exit {
+    animation: questionExit 0.3s ease forwards;
+}
+
+.game-card.question-enter {
+    animation: questionEnter 0.65s cubic-bezier(.2,.8,.2,1);
+}
+
+@keyframes questionExit {
+    to {
+        opacity: 0;
+        transform: scale(0.94) translateY(-20px);
+    }
+}
+
+@keyframes questionEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.88) translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.game-choice {
+    animation: buttonPop 0.6s cubic-bezier(.2,1.5,.5,1) both;
+}
+
+.game-choice:nth-child(1) {
+    animation-delay: 0.15s;
+}
+
+.game-choice:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+@keyframes buttonPop {
+    from {
+        opacity: 0;
+        transform: scale(0.65);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* VOTING — BIG PARTY ENERGY */
+
+@keyframes votePop {
+    0% {
+        transform: scale(1);
+    }
+    40% {
+        transform: scale(1.2) rotate(-2deg);
+    }
+    70% {
+        transform: scale(0.94) rotate(2deg);
+    }
+    100% {
+        transform: scale(1.08);
+    }
+}
+
+@keyframes voteGlow {
+    0%, 100% {
+        box-shadow: 0 8px 0 rgba(0,0,0,0.2);
+    }
+    50% {
+        box-shadow: 0 0 35px rgba(255,209,102,0.9),
+                    0 0 65px rgba(255,79,154,0.6);
+    }
+}
+
+.game-choice.vote-selected {
+    animation: votePop 0.55s ease forwards,
+               voteGlow 1.2s ease-in-out infinite;
+    opacity: 1 !important;
+    z-index: 2;
+    position: relative;
+    outline: 3px solid #ffd166;
+    outline-offset: 5px;
+}
+
+.game-choice.vote-not-selected {
+    opacity: 0.25 !important;
+    filter: grayscale(0.7);
+    transform: scale(0.92);
+}
+
+#game-feedback {
+    animation: feedbackBounce 0.65s cubic-bezier(.2,1.5,.5,1);
+}
+
+@keyframes feedbackBounce {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+/* FULL SCREEN PARTY CONFETTI */
+
+#confetti-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10000;
+}
+
+.confetti-piece {
+    position: absolute;
+    top: -30px;
+    width: 12px;
+    height: 18px;
+    opacity: 1;
+    animation: confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(1000deg);
+        opacity: 0;
+    }
+}
+/* =================================
+   THE WISH WALL
+================================= */
+
+.wish-wall-section {
+    background: #f5f0e7;
+    padding: 120px 8%;
+    text-align: center;
+}
+
+.wish-wall-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.wish-wall-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: normal;
+    color: #39352f;
+    margin: 20px 0;
+}
+
+.wish-wall-heading > p:last-child {
+    color: #756e63;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.wish-form {
+    max-width: 650px;
+    margin: 0 auto 100px;
+    padding: 45px;
+    background: #fffdf9;
+    border: 1px solid #dfd2bd;
+    text-align: left;
+    box-shadow: 0 15px 45px rgba(80,60,35,0.06);
+}
+
+.wish-form label {
+    display: block;
+    margin: 22px 0 10px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #927751;
+}
+
+.wish-form input,
+.wish-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #ded3c3;
+    background: #faf7f1;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #39352f;
+    outline: none;
+}
+
+.wish-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.wish-form input:focus,
+.wish-form textarea:focus {
+    border-color: #a78b60;
+}
+
+#post-wish-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 18px;
+    border: none;
+    background: #806b50;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+#post-wish-button:hover {
+    background: #5d4935;
+    transform: translateY(-3px);
+}
+
+#wish-feedback {
+    text-align: center;
+    color: #75664e;
+    font-family: Georgia, serif;
+}
+
+.wishes-display {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.wishes-display h3 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #39352f;
+    margin-bottom: 40px;
+}
+
+#wishes-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+@media (max-width: 600px) {
+    .wish-wall-section {
+        padding: 80px 6%;
+    }
+
+    .wish-form {
+        padding: 25px 20px;
+    }
+
+    #wishes-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* PERSONAL LETTER - SCRAPBOOK */
+
+.letter-section {
+    background: #eee6d8;
+    padding: 110px 8%;
+    overflow: hidden;
+}
+
+.letter-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.letter-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: normal;
+    color: #39352f;
+    margin-top: 12px;
+}
+
+.scrapbook {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.scrapbook-photo {
+    background: #fffdf7;
+    padding: 15px 15px 24px;
+    box-shadow: 0 15px 40px rgba(65, 48, 30, 0.18);
+    transform: rotate(-3deg);
+    position: relative;
+}
+
+.scrapbook-photo::before {
+    content: "";
+    position: absolute;
+    width: 105px;
+    height: 27px;
+    background: rgba(190, 169, 128, 0.55);
+    top: -12px;
+    left: 38%;
+    transform: rotate(2deg);
+}
+
+.scrapbook-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.scrapbook-photo > p {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #76664f;
+    margin: 18px 0 0;
+}
+
+.letter-content {
+    color: #514a40;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+}
+
+.letter-content .letter-to {
+    font-size: 21px;
+    color: #39352f;
+}
+
+.letter-signoff {
+    padding-top: 8px;
+    font-style: italic;
+    color: #806b50;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 768px) {
+    .letter-section {
+        padding: 75px 7%;
+    }
+
+    .letter-heading {
+        margin-bottom: 45px;
+    }
+
+    .scrapbook {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        max-width: 520px;
+    }
+
+    .scrapbook-photo {
+        width: 88%;
+        margin: 0 auto;
+    }
+
+    .letter-content {
+        font-size: 15px;
+    }
+}
+/* THE WEDDING QUEST */
+
+.wedding-quest-section {
+    padding: 110px 7%;
+    background: #211a35;
+    color: #fff7e8;
+    text-align: center;
+    overflow: hidden;
+}
+
+.quest-heading {
+    margin-bottom: 50px;
+}
+
+.quest-heading .section-label {
+    color: #ffd166;
+}
+
+.quest-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.quest-heading > p:last-child {
+    color: #d9cde9;
+}
+
+.quest-game {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background: #30234a;
+    border: 2px solid #8063a8;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.3);
+}
+
+.quest-intro h3,
+.quest-finish h3 {
+    color: #ffd166;
+    font-size: 28px;
+    margin: 20px 0 12px;
+}
+
+.quest-characters,
+.quest-finish-characters {
+    font-size: 55px;
+    margin: 25px 0;
+}
+
+.quest-intro p,
+.quest-finish p {
+    color: #e4d9ef;
+    line-height: 1.7;
+}
+
+#start-quest,
+#jump-quest {
+    border: 0;
+    border-radius: 12px;
+    padding: 15px 30px;
+    margin-top: 22px;
+    background: linear-gradient(135deg, #ff579a, #ff9c68);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #a83c70;
+}
+
+#start-quest:hover,
+#jump-quest:hover {
+    transform: translateY(-3px);
+}
+
+.quest-stage {
+    width: 100%;
+}
+
+.quest-status {
+    color: #ffd166;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.quest-world {
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    background: linear-gradient(#8bc9ed 0%, #d7eafa 70%, #f6d9b1 70%);
+    border: 3px solid #f6d9b1;
+}
+
+.quest-ground {
+    position: absolute;
+    bottom: 0;
+    height: 45px;
+    width: 100%;
+    background: repeating-linear-gradient(
+        90deg,
+        #688b54 0px,
+        #688b54 25px,
+        #7ba35e 25px,
+        #7ba35e 50px
+    );
+    border-top: 6px solid #a7c77b;
+}
+
+.quest-player {
+    position: absolute;
+    left: 65px;
+    bottom: 42px;
+    font-size: 45px;
+    z-index: 2;
+}
+
+.quest-girl {
+    position: absolute;
+    right: 55px;
+    bottom: 42px;
+    font-size: 48px;
+    z-index: 2;
+}
+
+.quest-instructions {
+    color: #e4d9ef;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.quest-finish {
+    padding: 25px 0;
+}
+
+.quest-finish h3 {
+    font-size: clamp(28px, 5vw, 46px);
+    text-shadow: 0 0 18px rgba(255,209,102,.4);
+}
+
+@media (max-width: 600px) {
+    .wedding-quest-section {
+        padding: 75px 5%;
+    }
+
+    .quest-game {
+        padding: 22px 14px;
+    }
+
+    .quest-world {
+        height: 230px;
+    }
+
+    .quest-player {
+        left: 20px;
+    }
+
+    .quest-girl {
+        right: 15px;
+    }
+}
+#quest-sound-toggle {
+    display: block;
+    margin: 18px auto 0;
+    padding: 9px 18px;
+    border: 1px solid #a78bfa;
+    border-radius: 20px;
+    background: transparent;
+    color: #eee3ff;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* =================================
+   THE WEDDING QUEST - ARCADE DESIGN
+================================= */
+
+.wedding-quest-section {
+    background: #1c102b;
+    color: #fff1c7;
+    padding: 85px 5%;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.quest-heading {
+    margin-bottom: 35px;
+}
+
+.quest-heading .section-label {
+    color: #f6c66b;
+    letter-spacing: 5px;
+}
+
+.quest-heading h2 {
+    color: #ffe49a;
+    font-family: Georgia, serif;
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    font-weight: 900;
+    text-shadow: 4px 4px #a33e45;
+    margin: 15px 0;
+}
+
+.quest-heading > p:last-child {
+    color: #f5d9a3;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.arcade-machine {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px;
+    background: linear-gradient(145deg, #f5c66d, #a94d43, #f5c66d);
+    border-radius: 20px;
+    box-shadow: 0 15px 0 #55243c, 0 25px 50px #0008;
+}
+
+.arcade-hud {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 18px;
+    background: #251936;
+    color: #ffe49a;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.arcade-hud button {
+    background: #45304f;
+    color: white;
+    border: 2px solid #f5c66d;
+    padding: 8px 13px;
+    cursor: pointer;
+}
+
+.arcade-screen {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #69bce9;
+    border: 5px solid #39243c;
+    aspect-ratio: 2 / 1;
+}
+
+#wedding-game {
+    display: block;
+    width: 100%;
+    height: 100%;
+    image-rendering: pixelated;
+}
+
+.arcade-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 20px;
+    background: rgba(25, 17, 42, .82);
+    color: #fff1c7;
+    font-family: monospace;
+    text-align: center;
+}
+
+.arcade-overlay[hidden] {
+    display: none;
+}
+
+.arcade-overlay h3 {
+    color: #ffe49a;
+    font-size: clamp(20px, 4vw, 38px);
+    text-shadow: 3px 3px #a33e45;
+    margin: 0;
+}
+
+.arcade-overlay p {
+    font-size: 16px;
+}
+
+.arcade-overlay button {
+    background: linear-gradient(#ff7192, #e83c70);
+    border: 4px solid #ffe49a;
+    color: white;
+    padding: 15px 30px;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 5px #8e294f;
+}
+
+.arcade-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 12px 5px;
+    color: #fff1c7;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.mobile-controls {
+    display: none;
+    gap: 10px;
+}
+
+.mobile-controls button,
+#quest-sound-toggle {
+    background: #382344;
+    color: #fff1c7;
+    border: 2px solid #f5c66d;
+    border-radius: 5px;
+    padding: 11px 16px;
+    font-family: monospace;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 650px) {
+    .wedding-quest-section {
+        padding: 65px 4%;
+    }
+
+    .arcade-machine {
+        padding: 7px;
+        border-radius: 12px;
+    }
+
+    .arcade-hud {
+        font-size: 10px;
+        padding: 9px 6px;
+        justify-content: center;
+    }
+
+    .arcade-screen {
+        aspect-ratio: 1.15 / 1;
+    }
+
+    .arcade-controls {
+        justify-content: center;
+    }
+
+    .desktop-controls {
+        display: none;
+    }
+
+    .mobile-controls {
+        display: flex;
+    }
+
+    .arcade-overlay p {
+        font-size: 12px;
+    }
+}
+
+/* Flower collection arcade effect */
+.flower-burst {
+    position: absolute;
+    z-index: 50;
+    transform: translate(-50%, -50%);
+    color: #ffe27a;
+    font-family: monospace;
+    font-size: 22px;
+    font-weight: 900;
+    text-shadow:
+        2px 2px 0 #8e3e68,
+        0 0 12px #ffcf55;
+    white-space: nowrap;
+    pointer-events: none;
+    animation: flowerScorePop 1s ease-out forwards;
+}
+
+@keyframes flowerScorePop {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 10px) scale(0.5);
+    }
+    20% {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(1.25);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -65px) scale(1);
+    }
+}
+
+/* WEDDING QUEST: refined arcade finish */
+.arcade-machine {
+    max-width: 1120px;
+    padding: 16px;
+    border-radius: 24px;
+    background: linear-gradient(145deg, #f7d88c 0%, #bd6952 48%, #f7c66f 100%);
+    box-shadow: 0 16px 0 #54283f, 0 28px 65px rgba(0,0,0,.42), inset 0 2px 0 rgba(255,255,255,.55);
+}
+.arcade-screen {
+    border: 6px solid #30203d;
+    border-radius: 4px;
+    isolation: isolate;
+}
+#wedding-game {
+    image-rendering: auto;
+}
+.arcade-overlay {
+    background: radial-gradient(ellipse at center, rgba(53,35,77,.72), rgba(25,15,38,.91));
+    backdrop-filter: blur(3px);
+}
+.arcade-overlay h3 {
+    letter-spacing: 1.5px;
+    text-shadow: 3px 3px 0 #a33e45, 0 0 24px rgba(255,220,140,.25);
+}
+.arcade-overlay button {
+    border-radius: 10px;
+    transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+.arcade-overlay button:hover {
+    transform: translateY(-3px) scale(1.035);
+    filter: brightness(1.08);
+    box-shadow: 0 8px 0 #8e294f, 0 0 25px rgba(255,209,102,.3);
+}
+.arcade-hud {
+    border-radius: 8px 8px 0 0;
+    min-height: 58px;
+}
+.arcade-hud span:first-child { color: #ff8fb4; }
+.arcade-controls button,
+#quest-pause {
+    transition: transform .15s ease, background .15s ease;
+}
+.arcade-controls button:active,
+#quest-pause:active { transform: translateY(2px) scale(.97); }
+.mobile-controls button {
+    min-width: 52px;
+    min-height: 48px;
+    touch-action: none;
+    user-select: none;
+}
+#quest-jump { min-width: 94px; background: linear-gradient(135deg,#ff7192,#e83c70); }
+.flower-burst { z-index: 5; pointer-events: none; }
+.quest-win-pop { animation: questWinPop .7s cubic-bezier(.2,1.3,.4,1) both; }
+@keyframes questWinPop {
+    0% { opacity: 0; transform: scale(.65) rotate(-3deg); }
+    65% { opacity: 1; transform: scale(1.06) rotate(1deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+@media (max-width: 650px) {
+    .arcade-machine { padding: 6px; }
+    .arcade-screen { border-width: 3px; }
+    .arcade-hud { gap: 7px; }
+    .arcade-controls { gap: 12px; }
+}
+.quest-win-kicker {
+    color: #ffd166;
+    font-size: 11px !important;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+.quest-win-stars {
+    color: #ffd166;
+    font-size: clamp(20px, 4vw, 34px);
+    letter-spacing: 8px;
+    text-shadow: 0 0 18px rgba(255,209,102,.65);
+    animation: winStars 1.8s ease-in-out infinite alternate;
+}
+@keyframes winStars {
+    from { transform: scale(.96); filter: brightness(.9); }
+    to { transform: scale(1.06); filter: brightness(1.25); }
+}
+
+
+/* FINAL GALLERY + MOBILE POLISH */
+.gallery-section {
+    padding-left: clamp(18px, 5vw, 76px);
+    padding-right: clamp(18px, 5vw, 76px);
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: dense;
+    gap: clamp(10px, 1.4vw, 20px);
+    column-count: initial;
+}
+.gallery-item {
+    margin: 0;
+    min-width: 0;
+    border-radius: 3px;
+    overflow: hidden;
+    background: #e2d8c8;
+    aspect-ratio: 4 / 5;
+}
+.gallery-item.gallery-large {
+    grid-row: span 2;
+    aspect-ratio: auto;
+}
+.gallery-item.gallery-wide {
+    grid-column: span 2;
+    aspect-ratio: 8 / 5;
+}
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .7s ease;
+}
+.gallery-item:hover img { transform: scale(1.035); }
+.gallery-item:focus-within { outline: 2px solid #a18a68; outline-offset: 3px; }
+
+img { max-width: 100%; }
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+button, input, textarea { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+
+@media (max-width: 768px) {
+    .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .gallery-item { aspect-ratio: 4 / 5; }
+    .gallery-item.gallery-large { grid-row: span 2; }
+    .gallery-item.gallery-wide { grid-column: span 2; aspect-ratio: 16 / 10; }
+    .gallery-section { padding-top: 76px; padding-bottom: 82px; }
+    .gallery-heading h2 { font-size: clamp(34px, 9vw, 48px); }
+    .gallery-intro { max-width: 34ch; margin: 0 auto; }
+    .lightbox { padding: 54px 12px 24px; }
+    .lightbox img { max-width: 100%; max-height: 78vh; }
+    .lightbox button { font-size: 27px; }
+    .lightbox-prev { left: 2px; }
+    .lightbox-next { right: 2px; }
+    .letter-section { padding-left: 6%; padding-right: 6%; }
+    .scrapbook { gap: 24px; }
+    .letter-content { min-width: 0; }
+    .letter-content p { overflow-wrap: anywhere; }
+    .wish-form { width: 100%; max-width: 100%; }
+    .wish-form input, .wish-form textarea { width: 100%; max-width: 100%; }
+    .arcade-machine { width: 100%; }
+    #wedding-game { display: block; width: 100%; height: auto; }
+}
+@media (max-width: 420px) {
+    .gallery-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .gallery-item { aspect-ratio: 3 / 4; }
+    .gallery-item.gallery-large { grid-row: span 2; }
+    .gallery-item.gallery-wide { grid-column: span 2; }
+    .countdown-grid { gap: 22px 28px; }
+    .countdown-item { min-width: 90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* EDITORIAL GALLERY FEATURE */
+
+.gallery-feature {
+    max-width: 1150px;
+    margin: 0 auto 90px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.gallery-feature-image {
+    position: relative;
+    padding: 14px;
+    border: 1px solid #c9b99e;
+}
+
+.gallery-feature-image img {
+    display: block;
+    width: 100%;
+    height: 570px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.gallery-feature-copy {
+    position: relative;
+    padding: 35px 10px;
+    text-align: left;
+}
+
+.gallery-feature-copy h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 3.5vw, 48px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: #514a40;
+    margin: 18px 0 28px;
+}
+
+.gallery-feature-copy p:not(.section-label) {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #777064;
+    margin-bottom: 22px;
+}
+
+.gallery-side-line {
+    display: block;
+    width: 65px;
+    height: 1px;
+    background: #b99b6c;
+    margin: 0 0 28px;
+}
+
+.gallery-feature-copy .gallery-side-line:last-child {
+    margin: 30px 0 0;
+}
+
+@media (max-width: 768px) {
+    .gallery-feature {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 60px;
+    }
+
+    .gallery-feature-image img {
+        height: 420px;
+    }
+
+    .gallery-feature-copy {
+        padding: 10px 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-feature-image img {
+        height: 350px;
+    }
+
+    .gallery-feature-copy h3 {
+        font-size: 34px;
+    }
+
+    .gallery-feature-copy p:not(.section-label) {
+        font-size: 15px;
+    }
+}
+/* FULL-WIDTH EXPERIENCE SECTIONS */
+
+.game-section,
+.wish-wall-section,
+.wedding-quest-section {
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    box-sizing: border-box;
+}
+
+/* Keep the content centred and readable */
+
+.game-heading,
+.game-card,
+.wish-wall-heading,
+.wish-form,
+.wishes-display,
+.quest-heading,
+.arcade-machine {
+    margin-left: auto;
+    margin-right: auto;
+}
+/* SUBTLE EDITORIAL GALLERY FRAME */
+
+.gallery-section {
+    position: relative;
+    isolation: isolate;
+}
+
+.gallery-section::before,
+.gallery-section::after {
+    content: "";
+    position: absolute;
+    top: 45px;
+    bottom: 45px;
+    width: 1px;
+    background: rgba(255, 253, 248, 0.95);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.gallery-section::before {
+    left: clamp(12px, 2.5vw, 36px);
+}
+
+.gallery-section::after {
+    right: clamp(12px, 2.5vw, 36px);
+}
+
+.gallery-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* REMOVE GALLERY SIDE GUTTERS */
+.gallery-section {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+    box-sizing: border-box;
+}
+
+/* Remove the decorative lines added earlier */
+.gallery-section::before,
+.gallery-section::after {
+    display: none;
+}
+@media (max-width: 650px) {
+    .wedding-quest-section {
+        width: 100vw;
+        max-width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+    }
+}
+/* MOBILE COUNTDOWN FIX */
+@media (max-width: 600px) {
+    .countdown-grid {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .countdown-item {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .countdown-item span {
+        font-size: clamp(30px, 8vw, 40px);
+    }
+
+    .countdown-item p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+}
+/* FINAL MOBILE COUNTDOWN LAYOUT */
+@media (max-width: 600px) {
+    .countdown-grid {
+        width: 100%;
+        max-width: 360px;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: nowrap !important;
+        justify-content: space-between;
+        gap: 8px !important;
+    }
+
+    .countdown-item {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .countdown-item span {
+        font-size: 32px;
+    }
+
+    .countdown-item p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+}
+/* MOBILE GALLERY: PRESERVE FULL PHOTOGRAPHS */
+@media (max-width: 480px) {
+    .gallery-grid {
+        display: block !important;
+        column-count: 1;
+        column-gap: 0;
+    }
+
+    .gallery-item,
+    .gallery-large,
+    .gallery-wide {
+        width: 100%;
+        height: auto !important;
+        margin-bottom: 16px;
+        break-inside: avoid;
+    }
+
+    .gallery-item img {
+        display: block;
+        width: 100%;
+        height: auto !important;
+        object-fit: contain;
+    }
+}
+/* FIX: REMOVE EMPTY GALLERY SPACE ON MOBILE */
+@media (max-width: 480px) {
+    .gallery-grid .gallery-item {
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: auto !important;
+    }
+
+    .gallery-grid .gallery-item img {
+        display: block;
+        width: 100%;
+        height: auto !important;
+        aspect-ratio: auto !important;
+        object-fit: contain;
+    }
+}
+
+/* SHARED QUIZ LEADERBOARD AND WEDDING QUEST COUNTERS */
+.quiz-leaderboard {
+    max-width: 850px;
+    margin: 34px auto 0;
+    padding: 30px 24px;
+    text-align: center;
+    color: #fff;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 22px;
+    position: relative;
+    z-index: 1;
+}
+.stats-kicker {
+    margin: 0 0 10px;
+    color: #ffd166;
+    font: 10px Arial, sans-serif;
+    letter-spacing: 3px;
+}
+.quiz-leaderboard h3 {
+    margin: 0 0 22px;
+    font: 400 clamp(23px, 4vw, 32px) Georgia, serif;
+    color: #fff;
+}
+.quiz-score-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+    gap: 14px;
+}
+.quiz-score-grid > div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 18px 12px;
+    border-radius: 14px;
+    background: rgba(0,0,0,0.16);
+}
+.quiz-score-grid span, .quest-stats span {
+    font: 10px Arial, sans-serif;
+    letter-spacing: 2px;
+}
+.quiz-score-grid strong {
+    font: 48px Georgia, serif;
+    color: #ffd166;
+    font-variant-numeric: tabular-nums;
+}
+.quiz-score-grid small {
+    font: 9px Arial, sans-serif;
+    letter-spacing: 2px;
+    color: #e4d8f2;
+}
+#quiz-stats-note {
+    margin: 18px 0 0;
+    color: #e4d8f2;
+    font-size: 13px;
+}
+.quest-stats {
+    max-width: 760px;
+    margin: 28px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    text-align: center;
+}
+.quest-stats > div {
+    padding: 22px 14px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(201,185,158,0.55);
+    border-radius: 14px;
+    color: #514a40;
+}
+.quest-stats span {
+    display: block;
+    color: #a18a68;
+    line-height: 1.5;
+}
+.quest-stats strong {
+    display: block;
+    margin-top: 8px;
+    font: 42px Georgia, serif;
+    color: #6b2632;
+    font-variant-numeric: tabular-nums;
+}
+@media (max-width: 480px) {
+    .quiz-leaderboard { padding: 25px 15px; }
+    .quiz-score-grid { gap: 9px; }
+    .quiz-score-grid strong { font-size: 40px; }
+    .quest-stats { gap: 9px; }
+    .quest-stats > div { padding: 18px 8px; }
+    .quest-stats span { font-size: 8px; letter-spacing: 1px; }
+    .quest-stats strong { font-size: 34px; }
+}

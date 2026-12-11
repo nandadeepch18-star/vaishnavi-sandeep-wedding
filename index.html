@@ -1,0 +1,1607 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Celebration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<section class="hero">
+
+    <p class="eyebrow">THE WEDDING CELEBRATION</p>
+
+    <img
+        src="Images/hero.jpg"
+        alt="Vaishnavi and Sandeep"
+        class="hero-photo"
+    >
+
+    <h1>Vaishnavi & Sandeep</h1>
+
+    <p class="wedding-date">31 DECEMBER 2026</p>
+
+   <a href="#story" class="explore-link" id="enter-link">ENTER</a> 
+
+</section>
+
+<section id="story" class="story-section">
+
+    <div class="story-heading">
+        <p class="section-label">BEHIND THE CELEBRATION</p>
+        <h2>Two people.<br>A lifetime of memories.</h2>
+        <p class="story-intro">
+            A glimpse into Vaishnavi and Sandeep's world,
+            the moments they share, and the people who make
+            their story special.
+        </p>
+    </div>
+
+    <div class="story-image">
+        <img src="Images/DSC_4532-Edit.jpg"
+             alt="Vaishnavi and Sandeep">
+    </div>
+
+</section>
+<!-- WEDDING COUNTDOWN -->
+
+<section id="countdown" class="countdown-section">
+
+    <p class="section-label">SAVE THE DATE</p>
+
+    <h2>The celebration awaits</h2>
+
+    <p class="countdown-date">31 DECEMBER 2026</p>
+
+    <div class="countdown-grid">
+
+        <div class="countdown-item">
+            <span id="days">--</span>
+            <p>DAYS</p>
+        </div>
+
+        <div class="countdown-item">
+            <span id="hours">--</span>
+            <p>HOURS</p>
+        </div>
+
+        <div class="countdown-item">
+            <span id="minutes">--</span>
+            <p>MINUTES</p>
+        </div>
+
+        <div class="countdown-item">
+            <span id="seconds">--</span>
+            <p>SECONDS</p>
+        </div>
+
+    </div>
+
+
+
+<!-- CINEMATIC PHOTO GALLERY -->
+<section id="gallery" class="gallery-section">
+
+    <div class="gallery-heading">
+        <p class="section-label">THE MOMENTS</p>
+        <h2>Through the years</h2>
+        <p class="gallery-intro">
+            A collection of moments, celebrations and memories.
+        </p>
+    </div>
+
+  <div class="gallery-feature">
+
+    <div class="gallery-feature-image">
+        <img src="Images/DSC_4826-Edit.jpg"
+             alt="Vaishnavi and Sandeep together">
+    </div>
+
+    <div class="gallery-feature-copy">
+        <span class="gallery-side-line"></span>
+
+        <p class="section-label">A STORY IN THE MAKING</p>
+
+        <h3>And then, there was us.</h3>
+
+        <p>
+            Some stories are made of grand moments. Others are made
+            of the little things: familiar laughter, shared memories,
+            and the people who make every occasion feel like home.
+        </p>
+
+        <p>
+            Through these photographs are glimpses of a journey that
+            brought two families together. And now, as Vaishnavi and
+            Sandeep begin a new chapter, we're lucky to celebrate
+            every bit of it with them.
+        </p>
+
+        <span class="gallery-side-line"></span>
+    </div>
+
+</div> 
+<div class="gallery-grid">
+
+    
+
+    <div class="gallery-item">
+        <img src="Images/DSC_4532-Edit.jpg" alt="A candid wedding moment">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_9074.jpg" alt="A wedding celebration memory">
+    </div>
+
+    <div class="gallery-item gallery-wide">
+        <img src="Images/hero.jpg" alt="The wedding celebration">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_5016.jpg" alt="A special celebration moment">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_8383.jpg" alt="Wedding festivities">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_8415.jpg" alt="Family celebration">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_8457.jpg" alt="A joyful wedding memory">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_9237.jpg" alt="A candid celebration photograph">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/DSC_9593.jpg" alt="Wedding festivities">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/TRN_2399.jpg" alt="A family wedding moment">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/TRN_2664.jpg" alt="A gathering with family and friends">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/TRN_2684.jpg" alt="A traditional celebration">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/TRN_3700.jpg" alt="A special family memory">
+    </div>
+
+    <div class="gallery-item">
+        <img src="Images/TRN_3918 (1).jpg" alt="A wedding celebration">
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- FULL SCREEN PHOTO VIEWER -->
+ <section id="bride-or-groom" class="game-section">
+    <div class="game-heading">
+        <p class="section-label">The Wedding Roast Room</p>
+        <h2>Bride or Groom?</h2>
+        <p>Let's see how well you know the couple.</p>
+    </div>
+
+    <div class="game-card">
+        <p id="question-number">QUESTION 1 OF 10</p>
+        <div class="game-progress">
+    <div class="game-progress-fill" id="game-progress-fill"></div>
+</div>
+        <h3 id="game-question">Loading question...</h3>
+
+        <div class="game-choices">
+            <button class="game-choice" id="vaishnavi-choice">
+                VAISHNAVI
+            </button>
+
+            <button class="game-choice" id="sandeep-choice">
+                SANDEEP
+            </button>
+        </div>
+
+        <p id="game-feedback"></p>
+
+        <button id="next-question" class="next-question" hidden>
+            NEXT QUESTION →
+        </button>
+    </div>
+    <div class="quiz-leaderboard" aria-live="polite">
+        <p class="stats-kicker">THE FAMILY RIVALRY</p>
+        <h3>Team Vaish vs Team Sandy</h3>
+        <div class="quiz-score-grid">
+            <div><span>TEAM VAISH</span><strong id="vaish-wins">—</strong><small>WINS</small></div>
+            <div><span>TEAM SANDY</span><strong id="sandy-wins">—</strong><small>WINS</small></div>
+        </div>
+        <p id="quiz-stats-note">Every completed quiz adds one win to the team with more votes.</p>
+    </div>
+    <div id="confetti-container" aria-hidden="true"></div>
+</section>
+<!-- THE WISH WALL -->
+
+<section id="wish-wall" class="wish-wall-section">
+
+    <div class="wish-wall-heading">
+        <p class="section-label">A LITTLE SOMETHING FROM YOU</p>
+        <h2>The Wish Wall</h2>
+        <p>Leave a little love for Vaishnavi & Sandeep.</p>
+    </div>
+
+    <div class="wish-form">
+
+        <label for="guest-name">YOUR NAME</label>
+        <input
+            type="text"
+            id="guest-name"
+            placeholder="Enter your name"
+            maxlength="50"
+        >
+
+        <label for="guest-message">YOUR WISH</label>
+        <textarea
+            id="guest-message"
+            placeholder="Write something lovely for the couple..."
+            maxlength="500"
+        ></textarea>
+
+        <button id="post-wish-button" type="button">
+            POST YOUR WISH ✨
+        </button>
+
+        <p id="wish-feedback"></p>
+
+    </div>
+
+    <div class="wishes-display">
+        <h3>Little notes, big memories.</h3>
+        <div id="wishes-list"></div>
+    </div>
+</section>
+</section>
+<section id="wedding-quest" class="wedding-quest-section">
+
+    <div class="quest-heading">
+        <p class="section-label">A LITTLE WEDDING ADVENTURE</p>
+        <h2>THE WEDDING QUEST</h2>
+        <p>SANDY'S MISSION: REACH VAISH! ♥</p>
+    </div>
+
+    <div class="arcade-machine">
+
+        <div class="arcade-hud">
+            <span id="quest-lives">♥ ♥ ♥</span>
+            <span id="quest-score">SCORE: 000000</span>
+            <span id="quest-flowers">FLOWERS: 0 / 7</span>
+            <button id="quest-pause" type="button">Ⅱ</button>
+        </div>
+
+        <div class="arcade-screen">
+            <canvas id="wedding-game" width="960" height="480">
+                Your browser does not support this game.
+            </canvas>
+
+            <div id="quest-start-screen" class="arcade-overlay">
+                <h3>READY, PLAYER ONE?</h3>
+                <p>Help Sandy reach Vaish!</p>
+                <button id="start-quest" type="button">▶ LET'S PLAY!</button>
+            </div>
+
+            <div id="quest-win-screen" class="arcade-overlay" hidden>
+                <p class="quest-win-kicker">THE FINAL LEVEL</p>
+                <h3>SANDY FOUND VAISH!</h3>
+                <p>Seven flowers, one beautiful beginning. Let the celebrations begin! ♥</p>
+                <p class="quest-win-kicker">MANGALAM! ✦ SUBHAM!</p>
+                <div class="quest-win-stars" aria-hidden="true">✦ ✿ ✦ ♥ ✦ ✿ ✦</div>
+                <button id="quest-restart" type="button">PLAY AGAIN</button>
+            </div>
+
+            <div id="quest-gameover-screen" class="arcade-overlay" hidden>
+                <h3>ONE MORE TRY?</h3>
+                <button id="quest-retry" type="button">TRY AGAIN</button>
+            </div>
+        </div>
+
+        <div class="arcade-controls">
+            <div class="desktop-controls">
+                ← → MOVE &nbsp;&nbsp; SPACE JUMP
+            </div>
+
+            <div class="mobile-controls">
+                <button id="quest-left" type="button">←</button>
+                <button id="quest-right" type="button">→</button>
+                <button id="quest-jump" type="button">JUMP ↑</button>
+            </div>
+
+            <button id="quest-sound-toggle" type="button">🔊 SOUND</button>
+        </div>
+
+    </div>
+    <div class="quest-stats" aria-live="polite">
+        <div><span>TOTAL PLAYS</span><strong id="quest-total-plays">—</strong></div>
+        <div><span>SUCCESSFUL COMPLETIONS</span><strong id="quest-total-completions">—</strong></div>
+    </div>
+</section>
+
+<section class="letter-section" id="our-letter">
+    <div class="letter-heading">
+        <p class="section-label">A NOTE FROM THE COUSINS</p>
+        <h2>Before the big day...</h2>
+    </div>
+
+    <div class="scrapbook">
+        <div class="scrapbook-photo">
+            <img src="Images/cousins.jpeg" alt="The six cousins, growing up together">
+            <p>THE ORIGINAL SIX ✦</p>
+        </div>
+
+        <div class="letter-content">
+            <p class="letter-to">To Sandeep &amp; Vaishnavi,</p>
+
+            <p>
+                Sandeep, being the eldest among the six of us, you've always
+                been the one we've looked up to. You'd do things first, and
+                the rest of us would follow. In many ways, you've been our
+                guide, our go-to person and, quite simply, one of our
+                favourite people.
+            </p>
+
+            <p>
+                And now, we're getting to celebrate the first wedding in the gang! I always had this thought that whoever you married should
+                feel like one of us too, someone who'd fit right into our
+                gang and share the same madness. And with Vaishnavi, I think
+                we've got exactly that.
+            </p>
+
+            <p>
+                We're so happy for you both, and even happier to have
+                Vaishnavi Vadina as part of our family. Here's to all the memories
+                we're yet to make together.
+            </p>
+
+            <p class="letter-signoff">Lots of love,<br>Nandu</p>
+        </div>
+    </div>
+</section>
+<div id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+
+    <button class="lightbox-prev" aria-label="Previous photo">&#10094;</button>
+
+    <img id="lightbox-image" src="" alt="Enlarged wedding photograph">
+
+    <button class="lightbox-next" aria-label="Next photo">&#10095;</button>
+</div>
+
+<script>
+const enterLink = document.getElementById("enter-link");
+const hero = document.querySelector(".hero");
+
+enterLink.addEventListener("click", function(event) {
+    event.preventDefault();
+
+    hero.classList.add("hero-exit");
+
+    setTimeout(function() {
+        document.getElementById("story").scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 700);
+});
+/* REVEAL ELEMENTS WHEN THEY ENTER THE SCREEN */
+
+const revealElements = document.querySelectorAll(
+    ".story-heading, .story-image"
+);
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("revealed");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+revealElements.forEach((element) => {
+    observer.observe(element);
+});
+/* RESTORE OPENING WHEN SCROLLING BACK TO TOP */
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY < 80) {
+        hero.classList.remove("hero-exit");
+    }
+});
+/* LIVE WEDDING COUNTDOWN */
+
+const weddingDate = new Date("2026-12-31T00:00:00+05:30").getTime();
+
+function updateCountdown() {
+    const now = new Date().getTime();
+    const difference = weddingDate - now;
+
+    const days = Math.max(0, Math.floor(difference / (1000 * 60 * 60 * 24)));
+    const hours = Math.max(0, Math.floor((difference / (1000 * 60 * 60)) % 24));
+    const minutes = Math.max(0, Math.floor((difference / (1000 * 60)) % 60));
+    const seconds = Math.max(0, Math.floor((difference / 1000) % 60));
+
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// WEDDING PHOTO VIEWER
+
+const galleryPhotos = document.querySelectorAll(".gallery-item img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightbox-image");
+const closeButton = document.querySelector(".lightbox-close");
+const prevButton = document.querySelector(".lightbox-prev");
+const nextButton = document.querySelector(".lightbox-next");
+
+let currentPhoto = 0;
+
+function showPhoto(index) {
+    currentPhoto = (index + galleryPhotos.length) % galleryPhotos.length;
+    lightboxImage.src = galleryPhotos[currentPhoto].src;
+    lightboxImage.alt = galleryPhotos[currentPhoto].alt;
+}
+
+galleryPhotos.forEach((photo, index) => {
+    photo.addEventListener("click", () => {
+        showPhoto(index);
+        lightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+    });
+});
+
+function closeViewer() {
+    lightbox.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+closeButton.addEventListener("click", closeViewer);
+
+prevButton.addEventListener("click", () => {
+    showPhoto(currentPhoto - 1);
+});
+
+nextButton.addEventListener("click", () => {
+    showPhoto(currentPhoto + 1);
+});
+
+lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) {
+        closeViewer();
+    }
+});
+
+document.addEventListener("keydown", (event) => {
+    if (!lightbox.classList.contains("active")) return;
+
+    if (event.key === "Escape") closeViewer();
+    if (event.key === "ArrowLeft") showPhoto(currentPhoto - 1);
+    if (event.key === "ArrowRight") showPhoto(currentPhoto + 1);
+});
+
+
+// BRIDE OR GROOM GAME
+
+const brideOrGroomQuestions = [
+    "Who is more likely to make the other laugh at the worst possible moment?",
+    "Who is more likely to win an argument even when they are clearly wrong?",
+    "Who is more likely to say “I told you so” and enjoy every second of it?",
+    "Who is more likely to forget where they kept their phone, keys, or wallet?",
+    "Who is more likely to make friends with a complete stranger at a family function?",
+    "Who is more likely to apologise first after an argument?",
+    "Who is more likely to keep a surprise secret until the very end?",
+    "Who is more likely to convince the other to cancel plans and stay home?",
+    "Who is more likely to spoil the other without even realising it?",
+    "Who is more likely to be the first to say “Okay fine, you win” just to keep the peace?"
+];
+
+let currentGameQuestion = 0;
+let vaishQuestionPicks = 0;
+let sandyQuestionPicks = 0;
+
+const questionNumber = document.getElementById("question-number");
+const gameQuestion = document.getElementById("game-question");
+const vaishnaviChoice = document.getElementById("vaishnavi-choice");
+const sandeepChoice = document.getElementById("sandeep-choice");
+const gameFeedback = document.getElementById("game-feedback");
+const gameProgressFill = document.getElementById("game-progress-fill");
+const nextQuestionButton = document.getElementById("next-question");
+
+function loadGameQuestion() {
+    questionNumber.textContent =
+        `QUESTION ${currentGameQuestion + 1} OF ${brideOrGroomQuestions.length}`;
+
+    gameQuestion.textContent = brideOrGroomQuestions[currentGameQuestion];
+    gameProgressFill.style.width =
+    `${((currentGameQuestion + 1) / brideOrGroomQuestions.length) * 100}%`;
+    gameFeedback.textContent = "";
+    nextQuestionButton.hidden = true;
+
+    vaishnaviChoice.disabled = false;
+    sandeepChoice.disabled = false;
+vaishnaviChoice.classList.remove("vote-selected", "vote-not-selected");
+sandeepChoice.classList.remove("vote-selected", "vote-not-selected");
+    vaishnaviChoice.style.opacity = "1";
+    sandeepChoice.style.opacity = "1";
+}
+// FULL SCREEN CONFETTI CELEBRATION
+
+function launchConfetti() {
+    const container = document.getElementById("confetti-container");
+
+    const colours = [
+        "#ff4f9a",
+        "#ffd166",
+        "#55d6ff",
+        "#a78bfa",
+        "#7bed9f",
+        "#ff914d"
+    ];
+
+    for (let i = 0; i < 180; i++) {
+        const piece = document.createElement("div");
+        piece.classList.add("confetti-piece");
+
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.backgroundColor =
+            colours[Math.floor(Math.random() * colours.length)];
+
+        piece.style.animationDuration =
+            (Math.random() * 2 + 2) + "s";
+
+        piece.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+        piece.style.borderRadius =
+            Math.random() > 0.5 ? "50%" : "2px";
+
+        container.appendChild(piece);
+
+        piece.addEventListener("animationend", function () {
+            piece.remove();
+        });
+    }
+}
+function castVote(name) {
+    if (name === "Vaishnavi") vaishQuestionPicks++;
+    else sandyQuestionPicks++;
+
+    gameFeedback.textContent =
+        "Vote recorded. The Roast Room will remember this.";
+
+    const selectedButton =
+        name === "Vaishnavi" ? vaishnaviChoice : sandeepChoice;
+
+    const otherButton =
+        name === "Vaishnavi" ? sandeepChoice : vaishnaviChoice;
+
+    selectedButton.classList.add("vote-selected");
+    otherButton.classList.add("vote-not-selected");
+
+    vaishnaviChoice.disabled = true;
+    sandeepChoice.disabled = true;
+
+    nextQuestionButton.hidden = false;
+
+    if (currentGameQuestion === brideOrGroomQuestions.length - 1) {
+        nextQuestionButton.textContent = "FINISH GAME";
+    }
+}
+
+vaishnaviChoice.addEventListener("click", function () {
+    castVote("Vaishnavi");
+});
+
+sandeepChoice.addEventListener("click", function () {
+    castVote("Sandeep");
+});
+
+nextQuestionButton.addEventListener("click", function () {
+    const gameCard = document.querySelector(".game-card");
+
+    gameCard.classList.remove("question-enter");
+    gameCard.classList.add("question-exit");
+
+    setTimeout(function () {
+        currentGameQuestion++;
+
+        if (currentGameQuestion < brideOrGroomQuestions.length) {
+            loadGameQuestion();
+
+            gameCard.classList.remove("question-exit");
+            void gameCard.offsetWidth;
+            gameCard.classList.add("question-enter");
+
+        } else {
+            questionNumber.textContent = "THE ROAST ROOM HAS SPOKEN.";
+            const quizWinner = vaishQuestionPicks > sandyQuestionPicks
+                ? "Vaishnavi"
+                : sandyQuestionPicks > vaishQuestionPicks ? "Sandeep" : null;
+            if (quizWinner) {
+                recordQuizWinner(quizWinner);
+                gameFeedback.textContent = `Team ${quizWinner === "Vaishnavi" ? "Vaish" : "Sandy"} takes this round! Thanks for playing.`;
+            } else {
+                gameFeedback.textContent = "It's a tie! No team win added this round. Thanks for playing.";
+            }
+            launchConfetti();
+            gameQuestion.textContent =
+                "10 questions. A suspicious number of opinions. Not a single innocent person.";
+
+            vaishnaviChoice.hidden = true;
+            sandeepChoice.hidden = true;
+            nextQuestionButton.hidden = true;
+
+            gameCard.classList.remove("question-exit");
+            gameCard.classList.add("question-enter");
+        }
+    }, 300);
+});
+
+loadGameQuestion();
+
+// SUPABASE CONNECTION
+const weddingSupabase = window.supabase.createClient(
+    "https://xbprxhlmnbjswnfvcexb.supabase.co",
+    "sb_publishable_mZebJo4dPK-1zvowg8I4kw_RUCNHiAc"
+);
+
+// SHARED WEDDING GAME STATISTICS
+async function refreshWeddingStats() {
+    const { data, error } = await weddingSupabase.rpc("get_wedding_stats");
+    if (error || !data || !data.length) return;
+    const stats = data[0];
+    document.getElementById("vaish-wins").textContent = Number(stats.vaish_wins).toLocaleString("en-IN");
+    document.getElementById("sandy-wins").textContent = Number(stats.sandy_wins).toLocaleString("en-IN");
+    document.getElementById("quest-total-plays").textContent = Number(stats.game_plays).toLocaleString("en-IN");
+    document.getElementById("quest-total-completions").textContent = Number(stats.game_completions).toLocaleString("en-IN");
+}
+
+async function recordQuizWinner(winner) {
+    const { error } = await weddingSupabase.rpc("record_quiz_winner", { p_winner: winner });
+    if (error) {
+        document.getElementById("quiz-stats-note").textContent = "Your result could not be saved. Please try again later.";
+        return;
+    }
+    document.getElementById("quiz-stats-note").textContent = `One win added for Team ${winner === "Vaishnavi" ? "Vaish" : "Sandy"}.`;
+    await refreshWeddingStats();
+}
+
+async function recordGamePlay() {
+    const { error } = await weddingSupabase.rpc("record_game_play");
+    if (!error) await refreshWeddingStats();
+}
+
+async function recordGameCompletion() {
+    const { error } = await weddingSupabase.rpc("record_game_completion");
+    if (!error) await refreshWeddingStats();
+}
+
+refreshWeddingStats();
+
+// WISH WALL: POST AND DISPLAY MESSAGES
+
+const wishName = document.getElementById("guest-name");
+const wishMessage = document.getElementById("guest-message");
+const postWishButton = document.getElementById("post-wish-button");
+const wishFeedback = document.getElementById("wish-feedback");
+const wishesList = document.getElementById("wishes-list");
+
+async function loadWishes() {
+    const { data, error } = await weddingSupabase
+        .from("wishes")
+        .select("*")
+        .order("created_at", { ascending: false });
+
+    if (error) {
+        wishFeedback.textContent = "Could not load wishes. Please refresh.";
+        return;
+    }
+
+    wishesList.replaceChildren();
+
+    data.forEach((wish) => {
+        const card = document.createElement("div");
+        card.className = "wish-card";
+
+        const name = document.createElement("h4");
+        name.textContent = wish.guest_name;
+
+        const message = document.createElement("p");
+        message.textContent = wish.message;
+
+        card.append(name, message);
+        wishesList.appendChild(card);
+    });
+}
+
+postWishButton.addEventListener("click", async () => {
+    const name = wishName.value.trim();
+    const message = wishMessage.value.trim();
+
+    if (!name || !message) {
+        wishFeedback.textContent = "Please enter your name and wish.";
+        return;
+    }
+
+    postWishButton.disabled = true;
+    postWishButton.textContent = "POSTING...";
+
+    const { error } = await weddingSupabase
+        .from("wishes")
+        .insert([{ guest_name: name, message: message }]);
+
+    if (error) {
+        wishFeedback.textContent = "Something went wrong. Please try again.";
+    } else {
+        wishFeedback.textContent = "Your wish has been added! ✨";
+        wishName.value = "";
+        wishMessage.value = "";
+        await loadWishes();
+    }
+
+    postWishButton.disabled = false;
+    postWishButton.textContent = "POST YOUR WISH ✨";
+});
+
+loadWishes();
+
+
+/* =========================================
+   THE WEDDING QUEST - PIXEL GAME ENGINE
+   ========================================= */
+
+const canvas = document.getElementById("wedding-game");
+const ctx = canvas.getContext("2d");
+
+const startScreen = document.getElementById("quest-start-screen");
+const winScreen = document.getElementById("quest-win-screen");
+const gameOverScreen = document.getElementById("quest-gameover-screen");
+
+const scoreDisplay = document.getElementById("quest-score");
+const flowerDisplay = document.getElementById("quest-flowers");
+const livesDisplay = document.getElementById("quest-lives");
+
+const startButton = document.getElementById("start-quest");
+const restartButton = document.getElementById("quest-restart");
+const retryButton = document.getElementById("quest-retry");
+const pauseButton = document.getElementById("quest-pause");
+const soundButton = document.getElementById("quest-sound-toggle");
+
+const W = 960;
+const H = 480;
+const WORLD = 4300;
+const GROUND = 410;
+
+let gameActive = false;
+let paused = false;
+let muted = false;
+let animationFrame;
+let lastTime = 0;
+let camera = 0;
+let score = 0;
+let flowers = 0;
+let lives = 5;
+let audioContext = null;
+let frame = 0;
+let victoryPose = false;
+
+const keys = {};
+const collected = new Set();
+
+const player = {
+    x: 90,
+    y: GROUND - 64,
+    width: 40,
+    height: 64,
+    vx: 0,
+    vy: 0,
+    speed: 4.5,
+    jump: -17.5,
+    grounded: true,
+    facing: 1,
+    invincible: 0
+};
+
+const flowerPositions = [
+    480, 920, 1390, 1850, 2390, 3020, 3600
+];
+
+const obstacles = [
+    { x: 700, width: 45, height: 45 },
+    { x: 1190, width: 55, height: 50 },
+    { x: 1640, width: 48, height: 45 },
+    { x: 2180, width: 60, height: 48 },
+    { x: 2730, width: 45, height: 50 },
+    { x: 3300, width: 60, height: 45 }
+];
+
+const gaps = [];
+
+function pixelRect(x, y, w, h, color) {
+    ctx.fillStyle = color;
+    ctx.fillRect(Math.round(x), Math.round(y), w, h);
+}
+
+function sound(frequency, duration = 0.14, type = 'triangle', volume = 0.07) {
+    if (muted) return;
+    try {
+        audioContext = audioContext || new (window.AudioContext || window.webkitAudioContext)();
+        if (audioContext.state === 'suspended') audioContext.resume();
+        const now = audioContext.currentTime;
+        const oscillator = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+        oscillator.type = type;
+        oscillator.frequency.setValueAtTime(frequency, now);
+        oscillator.frequency.exponentialRampToValueAtTime(Math.max(50, frequency * 0.72), now + duration);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(volume, now + 0.012);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+        oscillator.connect(gain); gain.connect(audioContext.destination);
+        oscillator.start(now); oscillator.stop(now + duration + 0.02);
+    } catch (error) { /* Audio is optional on browsers that block it. */ }
+}
+
+function playJingle(notes, gap = 0.11) {
+    notes.forEach((note, index) => setTimeout(() => sound(note, 0.22, 'triangle', 0.065), index * gap * 1000));
+}
+
+function playWeddingCelebration() {
+    // Bright ceremonial melody with a short, festive rhythmic pulse.
+    const melody = [659, 784, 988, 784, 1047, 1319, 1175, 1319, 1568];
+    melody.forEach((note, index) => {
+        setTimeout(() => sound(note, 0.24, index % 3 === 0 ? 'triangle' : 'sine', 0.075), index * 145);
+    });
+    // Low, soft drum-like beats underneath the melody.
+    [0, 2, 4, 6, 8].forEach((beat) => {
+        setTimeout(() => sound(105, 0.13, 'sine', 0.11), beat * 145);
+        setTimeout(() => sound(210, 0.07, 'triangle', 0.045), beat * 145 + 45);
+    });
+}
+
+function haptic(pattern = 18) {
+    if (navigator.vibrate) navigator.vibrate(pattern);
+}
+
+function drawCloud(x, y, scale = 1) {
+    const s = scale;
+
+    // Soft shadow underneath
+    pixelRect(x + 12*s, y + 25*s, 72*s, 15*s, "#b9e5f5");
+
+    // Main cloud body
+    pixelRect(x + 4*s, y + 17*s, 88*s, 22*s, "#ffffff");
+    pixelRect(x + 17*s, y + 7*s, 27*s, 30*s, "#ffffff");
+    pixelRect(x + 35*s, y - 2*s, 29*s, 39*s, "#ffffff");
+    pixelRect(x + 57*s, y + 9*s, 25*s, 28*s, "#ffffff");
+
+    // Subtle highlights
+    pixelRect(x + 20*s, y + 10*s, 19*s, 5*s, "#ffffff");
+    pixelRect(x + 39*s, y + 1*s, 19*s, 5*s, "#ffffff");
+
+    // Cool blue underside shading
+    pixelRect(x + 8*s, y + 33*s, 20*s, 5*s, "#e4f5fc");
+    pixelRect(x + 57*s, y + 32*s, 23*s, 5*s, "#d8effa");
+}
+
+
+function drawBackground() {
+    const sky = ctx.createLinearGradient(0, 0, 0, H);
+    sky.addColorStop(0, "#168bd5");
+    sky.addColorStop(0.72, "#9ce0f0");
+    sky.addColorStop(1, "#e5edbd");
+
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, W, H);
+
+    // Distant hills
+    for (let i = 0; i < 8; i++) {
+        const x = ((i * 180 - camera * 0.18) % 1500 + 1500) % 1500 - 250;
+
+        ctx.fillStyle = "#478b88";
+        ctx.beginPath();
+        ctx.moveTo(x, 300);
+        ctx.lineTo(x + 100, 180 + (i % 3) * 25);
+        ctx.lineTo(x + 220, 300);
+        ctx.fill();
+
+        ctx.fillStyle = "#34796f";
+        ctx.beginPath();
+        ctx.moveTo(x + 100, 300);
+        ctx.lineTo(x + 190, 215);
+        ctx.lineTo(x + 300, 300);
+        ctx.fill();
+    }
+
+    for (let i = 0; i < 5; i++) {
+        drawCloud(
+            ((i * 260 - camera * 0.12) % 1250 + 1250) % 1250 - 100,
+            55 + (i % 2) * 65,
+            0.8
+        );
+    }
+
+ 
+  // Pixel-art lake reflections
+  for (let i = 0; i < 24; i++) {
+      const rippleX = ((i * 79 - camera * 0.35 + frame * 0.65 + W * 3) % (W + 80)) - 40;
+    const rippleY = 310 + (i * 17) % 57;
+      const rippleWidth = 12 + (i % 4) * 7;
+
+      pixelRect(rippleX, rippleY, rippleWidth, 2, "#b9f0e8");
+      pixelRect(rippleX + 5, rippleY + 3, rippleWidth - 8, 2, "#80d7d6");
+  }
+
+  // Golden temple reflections
+  const reflectionX = 740 - camera * 0.3;
+
+  pixelRect(reflectionX + 24, 316, 65, 3, "#e5c17d");
+  pixelRect(reflectionX + 36, 323, 43, 2, "#d9a45e");
+  pixelRect(reflectionX + 46, 330, 24, 2, "#f0cf83");
+
+  // Coconut palms in the distant landscape
+  const palmPositions = [110, 430, 610];
+
+  palmPositions.forEach((worldX, index) => {
+      const px = ((worldX - camera * 0.18 + W * 2) % (W + 100)) - 50;
+      const baseY = 378;
+      const topY = 235 + (index % 2) * 18;
+
+      // Curved-looking pixel trunk
+      pixelRect(px + 19, topY + 35, 10, 110, "#80523b");
+      pixelRect(px + 23, topY + 40, 5, 100, "#b77b4b");
+      
+      // Fuller layered coconut-palm crown
+      pixelRect(px + 8, topY + 20, 34, 8, "#24543f");
+      pixelRect(px + 13, topY + 12, 25, 9, "#34795a");
+      pixelRect(px + 19, topY + 5, 14, 9, "#438b61");
+
+      // Left sweeping fronds
+      pixelRect(px - 17, topY + 15, 25, 7, "#34795a");
+      pixelRect(px - 27, topY + 7, 17, 8, "#438b61");
+      pixelRect(px - 34, topY - 1, 15, 8, "#34795a");
+
+      // Right sweeping fronds
+      pixelRect(px + 38, topY + 15, 25, 7, "#34795a");
+      pixelRect(px + 51, topY + 7, 17, 8, "#438b61");
+      pixelRect(px + 59, topY - 1, 15, 8, "#34795a");
+
+      // Upper leaves
+      pixelRect(px + 2, topY + 2, 19, 7, "#34795a");
+      pixelRect(px + 31, topY + 2, 19, 7, "#34795a");
+
+
+      // Coconuts
+      pixelRect(px + 20, topY + 29, 6, 6, "#a96d43");
+      pixelRect(px + 28, topY + 29, 6, 6, "#a96d43");
+  });
+  
+// Distant South Indian temple gopuram
+const templeX = 740 - camera * 0.3;
+
+// Soft golden halo behind the temple
+pixelRect(templeX + 5, 220, 120, 150, "#d9b66b");
+
+// Main temple base
+pixelRect(templeX + 12, 300, 105, 76, "#b77b4b");
+pixelRect(templeX + 7, 292, 115, 12, "#e6bd72");
+pixelRect(templeX + 15, 310, 99, 8, "#d99c58");
+
+// Tower tiers
+pixelRect(templeX + 22, 265, 85, 28, "#d6a15d");
+pixelRect(templeX + 17, 258, 95, 8, "#f0cf83");
+
+pixelRect(templeX + 30, 239, 69, 23, "#c98c50");
+pixelRect(templeX + 25, 232, 79, 8, "#f0cf83");
+
+pixelRect(templeX + 38, 216, 53, 20, "#d9a45e");
+pixelRect(templeX + 33, 209, 63, 8, "#f2d28c");
+
+pixelRect(templeX + 45, 194, 39, 18, "#c98b4d");
+pixelRect(templeX + 40, 187, 49, 8, "#f2d28c");
+
+// Crown and kalasam
+pixelRect(templeX + 53, 176, 23, 12, "#e6bd72");
+pixelRect(templeX + 59, 163, 11, 14, "#f3d58c");
+pixelRect(templeX + 62, 154, 5, 10, "#f8e2a5");
+
+// Decorative horizontal bands
+pixelRect(templeX + 24, 276, 80, 4, "#8c573c");
+pixelRect(templeX + 32, 247, 66, 4, "#8c573c");
+pixelRect(templeX + 40, 224, 50, 4, "#8c573c");
+
+// Entrance and shadow
+pixelRect(templeX + 49, 324, 31, 52, "#754936");
+pixelRect(templeX + 55, 333, 19, 43, "#3f302d");
+
+// Entrance pillars
+pixelRect(templeX + 26, 307, 8, 49, "#f0cf83");
+pixelRect(templeX + 96, 307, 8, 49, "#f0cf83");
+pixelRect(templeX + 22, 303, 16, 6, "#fff0bd");
+pixelRect(templeX + 92, 303, 16, 6, "#fff0bd");
+
+// Tiny ornamental details
+pixelRect(templeX + 42, 282, 6, 6, "#f8e2a5");
+pixelRect(templeX + 83, 282, 6, 6, "#f8e2a5");
+pixelRect(templeX + 57, 270, 12, 6, "#8c573c");
+
+
+    // Background flowers
+    for (let i = 0; i < 30; i++) {
+        const x = ((i * 113 - camera * 0.55) % 1100 + 1100) % 1100;
+        pixelRect(x, 383 + (i % 3) * 5, 5, 5, "#ff76a5");
+        pixelRect(x + 5, 378 + (i % 3) * 5, 5, 5, "#ffe17b");
+    }
+}
+
+function drawGround() {
+    let start = Math.floor(camera / 64) * 64;
+
+    for (let x = start; x < camera + W + 64; x += 64) {
+        const sx = x - camera;
+
+        const isGap = gaps.some(
+            gap => x + 64 > gap.start && x < gap.end
+        );
+
+        if (isGap) continue;
+
+        pixelRect(sx, GROUND, 64, 70, "#9b593e");
+        pixelRect(sx, GROUND, 64, 9, "#70b849");
+        pixelRect(sx, GROUND + 9, 64, 6, "#b1df66");
+
+        pixelRect(sx + 3, GROUND + 20, 25, 18, "#b8754b");
+        pixelRect(sx + 34, GROUND + 43, 26, 20, "#77442f");
+        // Small grass tufts
+if (Math.floor(x / 64) % 3 === 0) {
+    pixelRect(sx + 12, GROUND - 5, 3, 5, "#398b50");
+    pixelRect(sx + 16, GROUND - 7, 3, 7, "#55a85b");
+    pixelRect(sx + 20, GROUND - 4, 3, 4, "#398b50");
+}
+
+// Subtle soil texture
+pixelRect(sx + 10, GROUND + 31, 5, 4, "#a96c50");
+pixelRect(sx + 43, GROUND + 12, 7, 4, "#a96c50");
+pixelRect(sx + 52, GROUND + 57, 5, 3, "#633d32");
+    }
+
+    // Animated water in the gaps
+    gaps.forEach(gap => {
+        const x = gap.start - camera;
+        const width = gap.end - gap.start;
+
+        // Deep blue water
+        pixelRect(x, GROUND + 5, width, 70, "#2499d0");
+
+        // Bright water surface
+        pixelRect(x, GROUND + 5, width, 5, "#a4f2fa");
+
+        // Moving sunlight reflections
+        for (let i = 0; i < 5; i++) {
+            const rippleWidth = 14 + (i % 3) * 8;
+            const travel = (frame * 0.7 + i * 37) % (width + rippleWidth);
+            const rippleX = x + travel - rippleWidth;
+            const rippleY = GROUND + 18 + (i * 11) % 42;
+
+            if (rippleX + rippleWidth > x && rippleX < x + width) {
+                pixelRect(rippleX, rippleY, rippleWidth, 3, "#8de5f2");
+                pixelRect(rippleX + 4, rippleY + 4, rippleWidth - 8, 2, "#d2f8ff");
+            }
+        }
+    });
+
+}
+
+function drawSandy(x, y) {
+    const running = player.grounded && Math.abs(player.vx) > 0.5;
+    const airborne = !player.grounded;
+    const run = running ? Math.sin(frame * 0.42) : 0;
+    const bob = running ? Math.abs(run) * -4.5 : (airborne ? 0 : Math.sin(frame * 0.08) * 0.8);
+    const armSwing = running ? run * 13 : (airborne ? -5 : Math.sin(frame * 0.06) * 1.5);
+    const legSwing = running ? run * 13 : 0;
+    const lift = airborne ? Math.min(7, Math.abs(player.vy) * 0.35) : 0;
+
+    ctx.save();
+    ctx.translate(Math.round(x + player.width / 2), Math.round(y + 5 + bob));
+    if (player.facing < 0) ctx.scale(-1, 1);
+    ctx.scale(1.12, 1.12);
+
+    // Soft, responsive shadow makes jumps feel higher.
+    ctx.globalAlpha = airborne ? 0.25 : 0.34;
+    ctx.fillStyle = '#263c39';
+    ctx.beginPath();
+    ctx.ellipse(0, 60, airborne ? 13 : 19, airborne ? 3 : 5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.globalAlpha = 1;
+
+    // Flowing golden angavastram, animated separately from the body.
+    ctx.fillStyle = '#d99a35';
+    ctx.beginPath();
+    ctx.moveTo(-5, 20);
+    ctx.quadraticCurveTo(-22 - Math.abs(run) * 5, 22 + run * 2, -25 - Math.abs(run) * 5, 34 + bob * 0.2);
+    ctx.lineTo(-9, 31);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = '#ffe29a';
+    ctx.beginPath();
+    ctx.moveTo(-6, 20);
+    ctx.quadraticCurveTo(-17 - Math.abs(run) * 4, 23, -20 - Math.abs(run) * 4, 30);
+    ctx.lineTo(-9, 27);
+    ctx.closePath();
+    ctx.fill();
+
+    // Legs and dark traditional sandals.
+    ctx.lineCap = 'round';
+    ctx.strokeStyle = '#fff0d1';
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(-7, 42);
+    ctx.lineTo(-8 + legSwing, 55 - lift * 0.25);
+    ctx.moveTo(7, 42);
+    ctx.lineTo(8 - legSwing, 55 - lift * 0.25);
+    ctx.stroke();
+    ctx.strokeStyle = '#57362c';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(-8 + legSwing, 56 - lift * 0.25);
+    ctx.lineTo(-1 + legSwing, 57 - lift * 0.25);
+    ctx.moveTo(8 - legSwing, 56 - lift * 0.25);
+    ctx.lineTo(15 - legSwing, 57 - lift * 0.25);
+    ctx.stroke();
+
+    // White veshti with a crisp gold border.
+    ctx.fillStyle = '#fff7e5';
+    ctx.beginPath();
+    ctx.moveTo(-14, 34); ctx.lineTo(14, 34); ctx.lineTo(17, 45);
+    ctx.quadraticCurveTo(0, 50, -17, 45); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#d8a54b'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(-15, 43); ctx.quadraticCurveTo(0, 47, 16, 43); ctx.stroke();
+    ctx.strokeStyle = '#e5d2aa'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(0, 36); ctx.lineTo(0, 44); ctx.stroke();
+
+    // Kurta and gold shoulder border.
+    const kurta = ctx.createLinearGradient(-13, 10, 15, 40);
+    kurta.addColorStop(0, '#fff2d2'); kurta.addColorStop(1, '#e6bd68');
+    ctx.fillStyle = kurta;
+    ctx.beginPath();
+    ctx.moveTo(-11, 13); ctx.lineTo(11, 13); ctx.lineTo(15, 38);
+    ctx.quadraticCurveTo(0, 43, -15, 38); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#c68b35'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(-10, 17); ctx.lineTo(-13, 37); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(0, 15); ctx.lineTo(0, 37); ctx.stroke();
+
+    // Left arm swings while running; right arm carries the flower.
+    ctx.strokeStyle = '#d6a17d'; ctx.lineWidth = 7;
+    ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(-10, 19); ctx.lineTo(-17 - armSwing * 0.35, 29 + armSwing * 0.4); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(10, 19); ctx.lineTo(19, 25 - armSwing * 0.18); ctx.stroke();
+
+    // Neck and face.
+    ctx.fillStyle = '#d6a17d';
+    ctx.fillRect(-4, 7, 8, 8);
+    ctx.fillStyle = '#e8bb98';
+    ctx.beginPath(); ctx.ellipse(0, -3, 12, 14, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#30202a';
+    ctx.beginPath(); ctx.moveTo(-12, -7); ctx.quadraticCurveTo(-10, -21, 3, -18);
+    ctx.quadraticCurveTo(14, -17, 12, -5); ctx.lineTo(8, -10); ctx.lineTo(-8, -9); ctx.closePath(); ctx.fill();
+    ctx.fillRect(-12, -7, 4, 9);
+    ctx.fillRect(8, -8, 4, 9);
+    ctx.fillStyle = '#3c2925';
+    ctx.fillRect(-6, -3, 2.5, 2.5); ctx.fillRect(5, -3, 2.5, 2.5);
+    ctx.strokeStyle = '#713c32'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(-2, 5); ctx.quadraticCurveTo(2, 7, 5, 4); ctx.stroke();
+    // Short beard and moustache.
+    ctx.fillStyle = '#30202a';
+    ctx.beginPath(); ctx.moveTo(-7, 5); ctx.quadraticCurveTo(0, 15, 8, 5);
+    ctx.lineTo(6, 10); ctx.quadraticCurveTo(0, 14, -6, 10); ctx.closePath(); ctx.fill();
+    ctx.fillRect(-4, 3, 8, 2);
+
+    // Flower bouquet: held forward, with a little independent sway.
+    const bouquetSway = Math.sin(frame * (running ? 0.42 : 0.09)) * (running ? 3 : 1.2);
+    ctx.save();
+    ctx.translate(19, 24 - armSwing * 0.18);
+    ctx.rotate(bouquetSway * 0.025);
+    ctx.strokeStyle = '#347b45'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(5, -17); ctx.stroke();
+    ctx.fillStyle = '#3d8b4d';
+    ctx.beginPath(); ctx.ellipse(-2, -7, 5, 2, -0.5, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(5, -11, 5, 2, 0.5, 0, Math.PI * 2); ctx.fill();
+    const flower = (fx, fy, scale, color) => {
+        ctx.fillStyle = color;
+        for (let i = 0; i < 5; i++) {
+            const a = i * Math.PI * 2 / 5;
+            ctx.beginPath(); ctx.arc(fx + Math.cos(a) * 4 * scale, fy + Math.sin(a) * 4 * scale, 3.6 * scale, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = '#ffd65e'; ctx.beginPath(); ctx.arc(fx, fy, 2.5 * scale, 0, Math.PI * 2); ctx.fill();
+    };
+    flower(2, -18, 1, '#f45a9a');
+    flower(9, -13, 0.78, '#ff9ab9');
+    flower(-4, -12, 0.72, '#f7c45c');
+    ctx.restore();
+    ctx.restore();
+}
+
+function drawVaish(x, y) {
+    const px = Math.round(x), py = Math.round(y);
+    const breathe = Math.sin(frame * 0.07) * 1.2;
+    ctx.save();
+    ctx.translate(px + 20, py + breathe);
+    // Hair silhouette and braid.
+    ctx.fillStyle = '#2b2025';
+    ctx.beginPath(); ctx.arc(0, 8, 13, Math.PI, 0); ctx.lineTo(13, 24); ctx.lineTo(-13, 24); ctx.closePath(); ctx.fill();
+    ctx.fillRect(9, 13, 6, 34);
+    // Bridal silk sari, pleats and pallu.
+    const sari = ctx.createLinearGradient(-14, 18, 15, 62);
+    sari.addColorStop(0, '#c52f58'); sari.addColorStop(1, '#8e2147');
+    ctx.fillStyle = sari;
+    ctx.beginPath(); ctx.moveTo(-10, 18); ctx.lineTo(10, 18); ctx.lineTo(16, 61); ctx.quadraticCurveTo(0, 66, -17, 61); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#e9a94f';
+    ctx.beginPath(); ctx.moveTo(7, 20); ctx.lineTo(17, 27); ctx.lineTo(20, 58); ctx.lineTo(13, 61); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#ffd979'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(-16, 59); ctx.quadraticCurveTo(0, 64, 17, 59); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(9, 23); ctx.lineTo(16, 58); ctx.stroke();
+    // Blouse and arms.
+    ctx.fillStyle = '#e9a94f'; ctx.fillRect(-11, 18, 22, 15);
+    ctx.strokeStyle = '#e0b18f'; ctx.lineWidth = 6; ctx.lineCap = 'round';
+    ctx.beginPath();
+    if (victoryPose) {
+        ctx.moveTo(-10, 23); ctx.lineTo(-20, 7);
+        ctx.moveTo(10, 23); ctx.lineTo(20, 7);
+    } else {
+        ctx.moveTo(-10, 23); ctx.lineTo(-17, 39);
+        ctx.moveTo(10, 23); ctx.lineTo(16, 37);
+    }
+    ctx.stroke();
+    // Face.
+    ctx.fillStyle = '#f0c7a7'; ctx.beginPath(); ctx.ellipse(0, 7, 10, 12, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#2b2025'; ctx.beginPath(); ctx.arc(0, 2, 11, Math.PI, 0); ctx.fill();
+    ctx.fillRect(-10, 1, 3, 16); ctx.fillRect(7, 1, 3, 16);
+    ctx.fillStyle = '#30202a'; ctx.fillRect(-5, 7, 2, 2); ctx.fillRect(4, 7, 2, 2);
+    ctx.strokeStyle = '#9a5d50'; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(1, 10, victoryPose ? 4.5 : 3, 0.2, 2.7); ctx.stroke();
+    // Traditional jewellery and jasmine.
+    ctx.fillStyle = '#ffdf79'; ctx.fillRect(-6, 17, 12, 2); ctx.fillRect(-4, 20, 8, 2);
+    ctx.beginPath(); ctx.arc(-10, 10, 2.5, 0, Math.PI * 2); ctx.arc(10, 10, 2.5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#fff4d7';
+    for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(9 + (i % 2) * 3, -6 + i * 4, 2.5, 0, Math.PI * 2); ctx.fill(); }
+    ctx.restore();
+}
+
+function drawObstacle(obstacle) {
+    const x = obstacle.x - camera;
+    const y = GROUND - obstacle.height;
+
+    pixelRect(x, y, obstacle.width, obstacle.height, "#9c6546");
+    pixelRect(x, y, obstacle.width, 7, "#f2bd77");
+    pixelRect(x + 5, y + 12, obstacle.width - 10, 6, "#d48b54");
+    pixelRect(x + 5, y + 25, obstacle.width - 10, 6, "#75452f");
+}
+
+function drawFlower(x, y) {
+    pixelRect(x - 3, y + 6, 6, 10, "#368f4b");
+    pixelRect(x - 10, y, 8, 8, "#ff70a5");
+    pixelRect(x + 3, y, 8, 8, "#ff70a5");
+    pixelRect(x - 3, y - 7, 8, 8, "#ff70a5");
+    pixelRect(x - 3, y + 2, 8, 8, "#ffd45d");
+}
+
+function drawWeddingArch() {
+    const x = 4100 - camera;
+    if (x < -200 || x > W + 100) return;
+
+    pixelRect(x, 300, 16, 110, "#dca75c");
+    pixelRect(x + 135, 300, 16, 110, "#dca75c");
+    pixelRect(x - 5, 285, 160, 13, "#e9c277");
+    pixelRect(x + 10, 274, 130, 11, "#e9c277");
+
+    for (let i = 0; i < 8; i++) {
+        pixelRect(x + 10 + i * 17, 265 + Math.sin(i) * 5, 10, 10, "#f36c9e");
+    }
+
+    drawVaish(x + 55, GROUND - 64);
+}
+
+function drawScene() {
+    ctx.clearRect(0, 0, W, H);
+
+    drawBackground();
+    drawGround();
+
+    obstacles.forEach(drawObstacle);
+
+    flowerPositions.forEach((position, index) => {
+        if (!collected.has(index)) {
+            drawFlower(position - camera, 300 + (index % 2) * 35);
+        }
+    });
+
+    drawWeddingArch();
+    drawSandy(player.x - camera, player.y);
+
+    // Little foreground details
+    for (let i = 0; i < 20; i++) {
+        const x = ((i * 97 - camera) % 1100 + 1100) % 1100;
+        pixelRect(x, GROUND - 8, 5, 5, "#f46b9d");
+    }
+}
+
+function createFlowerBurst(x) {
+    const canvas = document.getElementById("wedding-game");
+    const rect = canvas.getBoundingClientRect();
+
+    const burst = document.createElement("div");
+    burst.className = "flower-burst";
+    burst.textContent = "✿ +100";
+    burst.style.left = `${Math.max(5, Math.min(95, (x / W) * 100))}%`;
+    burst.style.top = "55%";
+
+    canvas.parentElement.appendChild(burst);
+
+    setTimeout(() => burst.remove(), 1000);
+}
+
+function updateGame(delta) {
+    frame += delta;
+
+    if (keys.ArrowRight || keys.KeyD) {
+        player.vx = player.speed;
+        player.facing = 1;
+    } else if (keys.ArrowLeft || keys.KeyA) {
+        player.vx = -player.speed;
+        player.facing = -1;
+    } else {
+        player.vx *= 0.75;
+    }
+
+    player.x += player.vx * delta;
+
+    if (player.invincible > 0) player.invincible -= delta;
+
+    player.vy += 0.72 * delta;
+    player.y += player.vy * delta;
+
+    if (player.y + player.height >= GROUND) {
+        const inGap = gaps.some(
+            gap => player.x + 28 > gap.start && player.x + 8 < gap.end
+        );
+
+        if (!inGap) {
+            player.y = GROUND - player.height;
+            player.vy = 0;
+            player.grounded = true;
+        } else {
+            player.grounded = false;
+        }
+    } else {
+        player.grounded = false;
+    }
+
+    player.x = Math.max(0, Math.min(WORLD - 80, player.x));
+
+    // Collect seven flowers
+    flowerPositions.forEach((position, index) => {
+        if (
+            !collected.has(index) &&
+            Math.abs(player.x - position) < 38 &&
+            player.y < GROUND - 20
+        ) {
+            collected.add(index);
+            createFlowerBurst(position - camera);
+            flowers++;
+            score += 100;
+            sound(980, 0.16, "sine", 0.08);
+            haptic([18, 25, 18]);
+            updateHUD();
+        }
+    });
+
+    // Obstacle collisions
+    obstacles.forEach(obstacle => {
+        const overlap =
+            player.x + player.width - 8 > obstacle.x &&
+            player.x + 8 < obstacle.x + obstacle.width &&
+            player.y + player.height > GROUND - obstacle.height;
+
+        if (overlap && player.invincible <= 0) {
+            lives--;
+            player.invincible = 90;
+            player.vy = -7;
+            player.vx = -player.facing * 3;
+            sound(150, 0.2, "sawtooth", 0.045);
+            haptic([35, 25, 35]);
+            updateHUD();
+
+            if (lives <= 0) endGame();
+        }
+    });
+
+    if (player.y > H + 50) {
+        lives--;
+        player.x = Math.max(50, player.x - 100);
+        player.y = GROUND - player.height;
+        player.vy = 0;
+        player.invincible = 90;
+        updateHUD();
+
+        if (lives <= 0) endGame();
+    }
+
+    camera = Math.max(0, Math.min(WORLD - W, player.x - 250));
+
+    if (player.x > 4070 && flowers === 7) {
+        winGame();
+    }
+}
+
+function updateHUD() {
+    scoreDisplay.textContent = "SCORE: " + String(score).padStart(6, "0");
+    flowerDisplay.textContent = "FLOWERS: " + flowers + " / 7";
+    livesDisplay.textContent = "♥ ".repeat(lives) || "0 LIVES";
+}
+
+function gameLoop(timestamp) {
+    if (!gameActive || paused) return;
+
+    const delta = Math.min((timestamp - lastTime) / 16.67 || 1, 2);
+    lastTime = timestamp;
+
+    updateGame(delta);
+    drawScene();
+
+    animationFrame = requestAnimationFrame(gameLoop);
+}
+
+function jump() {
+    if (!gameActive || paused || !player.grounded) return;
+
+    player.vy = player.jump;
+    player.grounded = false;
+    sound(420, 0.13, "square", 0.055);
+    haptic(22);
+}
+
+function startGame() {
+    cancelAnimationFrame(animationFrame);
+    recordGamePlay();
+
+    score = 0;
+    flowers = 0;
+    lives = 5;
+    camera = 0;
+    frame = 0;
+    collected.clear();
+    victoryPose = false;
+
+    player.x = 90;
+    player.y = GROUND - player.height;
+    player.vx = 0;
+    player.vy = 0;
+    player.grounded = true;
+    player.invincible = 0;
+
+    paused = false;
+    gameActive = true;
+
+    startScreen.hidden = true;
+    winScreen.hidden = true;
+    gameOverScreen.hidden = true;
+    pauseButton.textContent = "Ⅱ";
+
+    updateHUD();
+    playJingle([523, 659, 784], 0.09);
+    lastTime = performance.now();
+    animationFrame = requestAnimationFrame(gameLoop);
+}
+
+function winGame() {
+    recordGameCompletion();
+    victoryPose = true;
+    gameActive = false;
+    cancelAnimationFrame(animationFrame);
+    player.vx = 0;
+    winScreen.hidden = false;
+    winScreen.classList.remove('quest-win-pop');
+    void winScreen.offsetWidth;
+    winScreen.classList.add('quest-win-pop');
+    launchConfetti();
+    setTimeout(launchConfetti, 850);
+    playWeddingCelebration();
+    haptic([35, 45, 35, 45, 80]);
+    // Keep the final couple visible behind the celebration overlay.
+    drawScene();
+}
+
+function endGame() {
+    gameActive = false;
+    cancelAnimationFrame(animationFrame);
+    gameOverScreen.hidden = false;
+}
+
+function togglePause() {
+    if (!gameActive) return;
+
+    paused = !paused;
+    pauseButton.textContent = paused ? "▶" : "Ⅱ";
+
+    if (!paused) {
+        lastTime = performance.now();
+        animationFrame = requestAnimationFrame(gameLoop);
+    }
+}
+
+startButton.addEventListener("click", startGame);
+restartButton.addEventListener("click", startGame);
+retryButton.addEventListener("click", startGame);
+pauseButton.addEventListener("click", togglePause);
+
+soundButton.addEventListener("click", () => {
+    muted = !muted;
+    soundButton.textContent = muted ? "🔇 SOUND OFF" : "🔊 SOUND";
+    if (!muted) sound(660);
+});
+
+document.addEventListener("keydown", event => {
+    if (event.target && ["INPUT", "TEXTAREA"].includes(event.target.tagName)) return;
+    if (["ArrowLeft", "ArrowRight", "ArrowUp", "Space"].includes(event.code)) event.preventDefault();
+
+    keys[event.code] = true;
+
+    if (event.code === "Space" || event.code === "ArrowUp") jump();
+});
+
+document.addEventListener("keyup", event => {
+    keys[event.code] = false;
+});
+
+// Mobile controls
+function holdButton(id, key) {
+    const button = document.getElementById(id);
+
+    button.addEventListener("pointerdown", event => {
+        event.preventDefault();
+        button.setPointerCapture?.(event.pointerId);
+        keys[key] = true;
+    });
+
+    ["pointerup", "pointerleave", "pointercancel", "lostpointercapture"].forEach(type => {
+        button.addEventListener(type, () => { keys[key] = false; });
+    });
+}
+
+holdButton("quest-left", "ArrowLeft");
+holdButton("quest-right", "ArrowRight");
+
+document.getElementById("quest-jump").addEventListener("pointerdown", event => {
+    event.preventDefault();
+    jump();
+});
+
+drawScene();
+updateHUD();
+
+</script>
+</body>
+</html>
