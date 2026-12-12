@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wedding Celebration</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">
-</script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
 
@@ -16,7 +15,7 @@
   <div class="temple-door temple-door-left" aria-hidden="true"></div>
   <div class="temple-door temple-door-right" aria-hidden="true"></div>
   <div class="temple-welcome-content">
-    <p class="temple-welcome-kicker">THE AUSPICES OF A NEW BEGINNING</p>
+    <p class="temple-welcome-kicker">WITH THE BLESSINGS OF THE DIVINE</p>
     <div class="temple-welcome-mark" aria-hidden="true">❈</div>
     <p class="temple-welcome-pretitle">A celebration awaits…</p>
     <h1>Vaishnavi <span>&</span> Sandeep</h1>
@@ -24,8 +23,10 @@
     <button id="temple-enter" class="temple-enter-button" type="button">ENTER THE CELEBRATION <span aria-hidden="true">→</span></button>
     <p class="temple-welcome-hint">TAP TO OPEN THE DOORS</p>
   </div>
-  <audio id="temple-nadaswaram" preload="none" loop src="Audio/nadaswaram.mp3"></audio>
+  <audio id="temple-nadaswaram" preload="none" src="Audio/nadaswaram.mp3"></audio>
 </div>
+
+
 
 
 <section class="hero">
@@ -1631,8 +1632,16 @@ updateHUD();
     welcome.classList.add("temple-opening");
     enter.disabled = true;
     if (music) {
-      try { await music.play(); } catch (error) {
-        console.info("Nadaswaram playback needs a local audio file and a fresh tap.", error);
+      try {
+        music.loop = false;
+        music.currentTime = 0;
+        await music.play();
+        window.setTimeout(() => {
+          music.pause();
+          music.currentTime = 0;
+        }, 5 * 1000);
+      } catch (error) {
+        console.info("Nadaswaram playback could not start.", error);
       }
     }
     window.setTimeout(() => {
