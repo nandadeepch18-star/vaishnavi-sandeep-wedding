@@ -6,9 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wedding Celebration</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">
+</script>
 </head>
 <body>
+
+<!-- CINEMATIC TEMPLE WELCOME -->
+<div id="temple-welcome" class="temple-welcome" role="dialog" aria-label="Welcome to the wedding celebration">
+  <div class="temple-door temple-door-left" aria-hidden="true"></div>
+  <div class="temple-door temple-door-right" aria-hidden="true"></div>
+  <div class="temple-welcome-content">
+    <p class="temple-welcome-kicker">THE AUSPICES OF A NEW BEGINNING</p>
+    <div class="temple-welcome-mark" aria-hidden="true">❈</div>
+    <p class="temple-welcome-pretitle">A celebration awaits…</p>
+    <h1>Vaishnavi <span>&</span> Sandeep</h1>
+    <p class="temple-welcome-date">31 DECEMBER 2026</p>
+    <button id="temple-enter" class="temple-enter-button" type="button">ENTER THE CELEBRATION <span aria-hidden="true">→</span></button>
+    <p class="temple-welcome-hint">TAP TO OPEN THE DOORS</p>
+  </div>
+  <audio id="temple-nadaswaram" preload="none" loop src="Audio/nadaswaram.mp3"></audio>
+</div>
+
 
 <section class="hero">
 
@@ -1601,6 +1619,29 @@ document.getElementById("quest-jump").addEventListener("pointerdown", event => {
 
 drawScene();
 updateHUD();
+
+
+// TEMPLE WELCOME: visitor-initiated entrance and nadaswaram
+(() => {
+  const welcome = document.getElementById("temple-welcome");
+  const enter = document.getElementById("temple-enter");
+  const music = document.getElementById("temple-nadaswaram");
+  if (!welcome || !enter) return;
+  enter.addEventListener("click", async () => {
+    welcome.classList.add("temple-opening");
+    enter.disabled = true;
+    if (music) {
+      try { await music.play(); } catch (error) {
+        console.info("Nadaswaram playback needs a local audio file and a fresh tap.", error);
+      }
+    }
+    window.setTimeout(() => {
+      welcome.classList.add("temple-dismissed");
+      welcome.setAttribute("aria-hidden", "true");
+      document.body.classList.add("temple-site-entered");
+    }, 1900);
+  }, { once: true });
+})();
 
 </script>
 </body>
