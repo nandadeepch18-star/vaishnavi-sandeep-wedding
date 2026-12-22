@@ -867,3 +867,408 @@ h1,h2,h3,.story-heading h2,.countdown-section h2,.gallery-heading h2,.game-headi
 @media(prefers-reduced-motion:reduce){
  .story-heading,.story-image,.countdown-section>* ,.gallery-heading,.gallery-feature,.gallery-item,.game-heading,.game-card,.wish-wall-heading,.wish-form,.wish-card,.quest-heading,.arcade-machine,.letter-heading,.scrapbook{animation:none!important}
 }
+
+
+/* ═══════════════════════════════════════════════════════════════
+   GRAND TEMPLE INVITATION PASS — Dravidian mandapam, not minimal
+   Decorative layer only: all existing HTML IDs and app logic stay.
+══════════════════════════════════════════════════════════════ */
+:root{
+  --temple-ink:#321b1b;
+  --temple-maroon:#64272d;
+  --temple-vermilion:#a64032;
+  --temple-gold:#c49a58;
+  --temple-gold-bright:#efd49d;
+  --temple-paper:#f5e8d3;
+  --temple-leaf:#425b3e;
+}
+body{
+  color:var(--temple-ink);
+  background-color:var(--temple-paper);
+  background-image:
+    radial-gradient(ellipse at 8% 12%,rgba(175,117,64,.10),transparent 28%),
+    radial-gradient(ellipse at 92% 84%,rgba(116,54,42,.08),transparent 30%),
+    repeating-linear-gradient(0deg,rgba(123,79,43,.018) 0 1px,transparent 1px 5px);
+}
+.wedding-nav{
+  min-height:68px;
+  gap:clamp(15px,2.8vw,42px);
+  background:#f8efdf;
+  border-bottom:3px double #b68a50;
+  box-shadow:0 5px 18px rgba(54,29,24,.12);
+}
+.wedding-nav:before{
+  content:"✥";
+  position:absolute;left:18px;top:50%;transform:translateY(-50%);
+  color:var(--temple-vermilion);font-size:19px;
+}
+.wedding-nav:after{
+  content:"✥";
+  position:absolute;right:18px;left:auto;top:50%;bottom:auto;
+  transform:translateY(-50%);height:auto;background:none;opacity:1;
+  color:var(--temple-vermilion);font-size:19px;
+}
+.wedding-nav a{color:#6e4034;font-size:9px;letter-spacing:.22em}
+.wedding-nav .nav-monogram{
+  color:var(--temple-maroon);
+  font-size:29px;
+  text-shadow:0 1px #f3d8a4;
+}
+
+/* Hero: the photograph sits inside a ceremonial gopuram frame */
+.hero{
+  min-height:min(920px,calc(100svh - 68px));
+  padding:clamp(72px,10vh,120px) 7%;
+  background:#291819;
+  overflow:hidden;
+}
+.hero-photo{
+  object-fit:cover;
+  object-position:center 42%;
+  filter:brightness(.53) saturate(.94) contrast(1.08);
+  transform:scale(1.025);
+}
+.hero:before{
+  inset:0;
+  border:0;
+  outline:0;
+  background:url("Images/temple-arch.svg") center/100% 100% no-repeat;
+  opacity:1;
+  z-index:2;
+}
+.hero:after{
+  content:"✥";
+  bottom:clamp(34px,5vh,58px);
+  z-index:3;
+  color:#f1d39b;
+  font-size:30px;
+  text-shadow:0 0 18px #9e6739;
+}
+.hero .eyebrow{
+  z-index:3;
+  padding:13px 26px;
+  margin-bottom:25px;
+  color:#f9e8c9;
+  background:rgba(64,24,24,.45);
+  border-top:1px solid #d4ad70;
+  border-bottom:1px solid #d4ad70;
+  font-size:10px;
+  letter-spacing:.38em;
+  text-shadow:0 2px 10px #24100f;
+}
+.hero h1{
+  z-index:3;
+  max-width:1100px;
+  color:#fff4df;
+  font-size:clamp(56px,9.2vw,128px);
+  line-height:.94;
+  text-shadow:0 5px 28px rgba(0,0,0,.7),0 1px 0 #8f5c3a;
+}
+.hero .wedding-date{
+  z-index:3;
+  color:#f0cf93;
+  padding:12px 22px;
+  background:rgba(54,20,21,.46);
+  border-top:1px solid rgba(230,194,133,.7);
+  border-bottom:1px solid rgba(230,194,133,.7);
+}
+.hero .explore-link{
+  z-index:3;
+  color:#fff1d7;
+  background:linear-gradient(135deg,rgba(117,37,38,.9),rgba(76,24,28,.94));
+  border:1px solid #e2bd7d;
+  box-shadow:0 5px 0 #5a2428,0 12px 26px rgba(0,0,0,.3);
+}
+.hero .explore-link:hover{background:#e5c48b;color:#3b2020}
+
+/* Temple-carved section language and kolam-inspired corner marks */
+.section-label{
+  color:#9a4b35;
+  font-size:10px;
+  letter-spacing:.3em;
+}
+.section-label:before,.section-label:after{
+  content:"✥";
+  display:inline-block;
+  margin:0 12px;
+  color:#b58a50;
+  font-size:11px;
+}
+.story-section,.countdown-section,.gallery-section,.wish-wall-section,.letter-section{
+  position:relative;
+  border-top:5px double rgba(157,100,55,.45);
+  border-bottom:5px double rgba(157,100,55,.45);
+  background-color:var(--temple-paper);
+  background-image:
+    radial-gradient(ellipse at 0 0,rgba(170,119,63,.14),transparent 34%),
+    radial-gradient(ellipse at 100% 100%,rgba(151,77,50,.09),transparent 34%),
+    repeating-linear-gradient(45deg,rgba(127,85,45,.025) 0 1px,transparent 1px 12px);
+}
+.story-section:before,.countdown-section:before,.gallery-section:before,.wish-wall-section:before,.letter-section:before{
+  inset:12px;
+  border:1px solid rgba(171,126,69,.48);
+  outline:1px solid rgba(171,126,69,.18);
+  outline-offset:4px;
+}
+.story-heading h2,.countdown-section h2,.gallery-heading h2,.game-heading h2,.wish-wall-heading h2,.quest-heading h2,.letter-heading h2{
+  color:#482724;
+  text-shadow:0 1px rgba(255,255,255,.55);
+}
+.story-intro,.gallery-intro,.gallery-feature-copy p:not(.section-label){
+  color:#77594b;
+}
+.story-image{
+  padding:13px;
+  border:3px double #b88a50;
+  background:#fff7e8;
+  box-shadow:0 18px 42px rgba(70,38,27,.18);
+}
+.story-image:before{
+  inset:-8px;
+  border:1px solid #b88a50;
+}
+.story-image img{
+  width:100%;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+
+/* Countdown as a carved temple announcement plaque */
+.countdown-section{
+  background-color:#ead4b8;
+  background-image:
+    url("Images/temple-gopuram.svg"),
+    radial-gradient(ellipse at 50% 25%,#fff5e4,transparent 65%),
+    linear-gradient(135deg,#e9d1b3,#f7e9d5 52%,#e6c9a8);
+  background-repeat:no-repeat;
+  background-position:center bottom,center,center;
+  background-size:min(340px,38vw) auto,cover,cover;
+}
+.countdown-section:before{
+  background:url("Images/invitation-ornament.svg") center top/ min(100%,1200px) 62px no-repeat;
+  border:0;
+  inset:0 0 auto;
+  height:65px;
+}
+.countdown-section:after{
+  opacity:.34;
+  width:min(300px,42vw);
+  height:340px;
+  background:url("Images/temple-gopuram.svg") center bottom/contain no-repeat;
+}
+.countdown-item{
+  border:3px double #b68b51;
+  outline:1px solid rgba(182,139,81,.3);
+  outline-offset:4px;
+  background:rgba(255,247,232,.82);
+  box-shadow:inset 0 0 0 5px rgba(255,255,255,.55),0 10px 25px rgba(90,55,33,.08);
+}
+.countdown-item span{color:#782f32}
+.countdown-item p{color:#996c3d}
+
+/* Gallery becomes a family wedding album with carved gold mounts */
+.gallery-section{
+  background-color:#f1e1ca;
+  background-image:
+    radial-gradient(ellipse at 50% 0,rgba(255,250,235,.92),transparent 58%),
+    repeating-linear-gradient(90deg,rgba(126,75,42,.025) 0 1px,transparent 1px 18px);
+}
+.gallery-heading:after{
+  height:64px;
+  background:url("Images/invitation-ornament.svg") center/contain no-repeat;
+}
+.gallery-feature-image,.gallery-item{
+  border:3px double #b78a50;
+  background:#fff6e6;
+  box-shadow:0 10px 28px rgba(70,38,27,.14),inset 0 0 0 4px rgba(255,255,255,.6);
+}
+.gallery-feature-image{padding:12px}
+.gallery-feature-image img{
+  height:auto!important;max-height:none!important;
+  object-fit:contain!important;
+}
+.gallery-grid{column-gap:18px}
+.gallery-item,.gallery-item.gallery-wide{
+  padding:9px;
+  margin-bottom:18px;
+}
+.gallery-item img{
+  width:100%;height:auto!important;object-fit:contain!important;
+  filter:saturate(1.03) contrast(1.02);
+}
+.gallery-item:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(70,38,27,.2)}
+
+/* Quiz: printed temple festival game card */
+.game-section{
+  background:
+    radial-gradient(ellipse at 50% 0,rgba(231,191,124,.2),transparent 50%),
+    repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 16px),
+    linear-gradient(135deg,#54252b,#762f32 48%,#421e25);
+  border-top:8px double #c99e61;
+  border-bottom:8px double #c99e61;
+}
+.game-heading h2{color:#fff0d5}
+.game-card{
+  border:5px double #bd9257;
+  outline:1px solid rgba(244,214,164,.55);
+  outline-offset:5px;
+  border-radius:2px;
+  background:
+    url("Images/invitation-ornament.svg") center 12px/90% 42px no-repeat,
+    linear-gradient(135deg,#fff6e6,#f0dfc5);
+  color:#4a2726;
+  box-shadow:0 24px 55px rgba(20,8,10,.35),inset 0 0 0 8px rgba(255,255,255,.35);
+}
+.game-card:before{color:#8d4535;margin-top:36px}
+#question-number{color:#873c35;border-color:#c49a58;background:#f6e7cf}
+#game-question{color:#4c2927}
+.game-choice{
+  color:#6b3032;
+  border:2px solid #b4864d;
+  background:#f8ecd8!important;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.65),0 5px 0 rgba(119,63,43,.18);
+}
+.game-choice:hover:not(:disabled){
+  color:#fff4df!important;
+  background:#873b36!important;
+  border-color:#e2c28d;
+}
+.game-choice.vote-selected{
+  color:#fff3dc!important;
+  background:#6d2e34!important;
+  border-color:#e6c58a;
+}
+#game-feedback{color:#8d4436}
+.next-question{background:#8b3b35;color:#fff3dc;border:1px solid #d9b77b}
+.quiz-leaderboard{
+  border:3px double #d5b174;
+  background:rgba(43,18,23,.48);
+  border-radius:2px;
+}
+.quiz-leaderboard h3{color:#fff0d5}
+.quiz-score-grid>div{border:1px solid rgba(230,195,133,.5);border-radius:2px}
+
+/* Wish Wall: marigold garden, handwritten palm-leaf/paper notes */
+.wish-wall-section{
+  background-color:#e9dfc5;
+  background-image:
+    radial-gradient(ellipse at 15% 20%,rgba(103,128,75,.14),transparent 28%),
+    radial-gradient(ellipse at 85% 80%,rgba(174,112,53,.16),transparent 30%),
+    linear-gradient(135deg,#f2e8d4,#e6d9bd);
+}
+.wish-wall-heading h2{color:#4c3929}
+.wish-form{
+  border:4px double #b68a50;
+  background:#fff7e8;
+  box-shadow:0 18px 38px rgba(69,54,32,.15),inset 0 0 0 6px rgba(255,255,255,.45);
+}
+#post-wish-button{
+  background:linear-gradient(135deg,#8a3a34,#64272d);
+  border:1px solid #c59a5a;
+  box-shadow:0 4px 0 #4d2026;
+}
+.wish-card{
+  border:2px solid #b78b52;
+  background:
+    linear-gradient(90deg,transparent 0 28px,rgba(168,91,71,.13) 28px 29px,transparent 29px),
+    repeating-linear-gradient(to bottom,#fff8e9 0 30px,#eadcc3 31px,#fff8e9 32px);
+  box-shadow:0 12px 25px rgba(67,50,31,.13);
+}
+.wish-card:after{
+  content:"✿";
+  position:absolute;left:8px;top:5px;
+  color:#a34e3e;font-size:13px;
+}
+.wish-card h4{color:#7c3534}
+.wish-card p{color:#6d5140}
+
+/* Quest as a temple-festival arcade cabinet */
+.wedding-quest-section{
+  border-top:8px double #d1a566;
+  border-bottom:8px double #d1a566;
+  background:
+    radial-gradient(ellipse at 50% 0,rgba(220,177,107,.22),transparent 50%),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 18px),
+    #49252a;
+}
+.quest-heading h2{color:#fff0d5}
+.arcade-machine{
+  border:5px double #e1bc7d;
+  border-radius:3px;
+  background:linear-gradient(135deg,#c59a5a,#7e3937 45%,#d5ad6d);
+  box-shadow:0 20px 0 #3d1d25,0 32px 65px rgba(0,0,0,.4),inset 0 0 0 3px rgba(255,255,255,.22);
+}
+.arcade-hud{background:#321d25;color:#f7dfb3;border-bottom:2px solid #c89d5d}
+.arcade-screen{border:5px solid #3c2025;box-shadow:inset 0 0 0 2px #c69a5c}
+.arcade-overlay{
+  background:radial-gradient(ellipse at center,rgba(104,47,47,.86),rgba(39,21,26,.96));
+}
+.arcade-overlay h3{color:#ffe5b2;text-shadow:2px 3px #5a252c}
+.arcade-overlay button,.arcade-controls button{
+  background:linear-gradient(135deg,#f1d29a,#c39251);
+  color:#48252a;border:2px solid #fff0cf;
+  box-shadow:0 5px 0 #6a3435;
+}
+.quest-stats>div{border:2px double #c69b5e;background:rgba(255,243,220,.08)}
+.quest-stats span{color:#f1d29a}
+.quest-stats strong{color:#fff0d5}
+
+/* Family letter as a decorated wedding keepsake */
+.letter-section{
+  background-color:#f6ead6;
+  background-image:
+    radial-gradient(ellipse at 0 0,rgba(184,134,74,.14),transparent 35%),
+    radial-gradient(ellipse at 100% 100%,rgba(143,73,55,.1),transparent 35%);
+}
+.scrapbook{
+  border:5px double #bb9159;
+  background:#fff7e8;
+  box-shadow:0 18px 45px rgba(70,42,27,.16),inset 0 0 0 7px rgba(255,255,255,.48);
+}
+.scrapbook-photo img{border:8px solid #fffaf0;outline:1px solid #c29a62}
+.letter-content{color:#725444}
+.letter-content .letter-to,.letter-content .letter-signoff{color:#813b37}
+
+/* Decorative transitions: ornamental reveal with calm motion */
+@keyframes templeRise{
+  from{opacity:0;transform:translateY(34px) scale(.985);filter:blur(2px)}
+  to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+@supports(animation-timeline:view()){
+  .story-heading,.story-image,.countdown-section>* ,.gallery-heading,.gallery-feature,.gallery-item,
+  .game-heading,.game-card,.wish-wall-heading,.wish-form,.wish-card,
+  .quest-heading,.arcade-machine,.letter-heading,.scrapbook{
+    animation:templeRise linear both;
+    animation-timeline:view();
+    animation-range:entry 0% entry 38%;
+  }
+}
+@media(max-width:760px){
+  .wedding-nav{min-height:58px;gap:14px;padding:0 28px}
+  .wedding-nav:before{left:7px;font-size:14px}
+  .wedding-nav:after{right:7px;font-size:14px}
+  .hero{min-height:calc(90svh - 58px);padding:62px 6% 84px}
+  .hero:before{background-size:100% 100%;opacity:.92}
+  .hero h1{font-size:clamp(48px,12vw,78px);max-width:90%}
+  .story-section:before,.countdown-section:before,.gallery-section:before,.wish-wall-section:before,.letter-section:before{inset:8px}
+  .gallery-grid{column-count:2;column-gap:10px}
+  .gallery-item,.gallery-item.gallery-wide{padding:5px;margin-bottom:10px}
+  .countdown-section{background-size:190px auto,cover,cover}
+  .countdown-item{min-width:0;flex:1 1 20%;padding:12px 5px}
+  .game-card{padding:34px 18px}
+  .arcade-machine{padding:7px}
+}
+@media(max-width:390px){
+  .wedding-nav{gap:10px;padding:0 22px}
+  .wedding-nav a{font-size:7px;letter-spacing:.12em}
+  .wedding-nav .nav-monogram{font-size:19px}
+  .hero h1{font-size:clamp(42px,11.5vw,58px)}
+  .section-label:before,.section-label:after{margin:0 5px}
+}
+@media(prefers-reduced-motion:reduce){
+  .story-heading,.story-image,.countdown-section>* ,.gallery-heading,.gallery-feature,.gallery-item,
+  .game-heading,.game-card,.wish-wall-heading,.wish-form,.wish-card,
+  .quest-heading,.arcade-machine,.letter-heading,.scrapbook{animation:none!important}
+}
