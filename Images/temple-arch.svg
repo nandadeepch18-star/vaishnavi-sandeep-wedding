@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" fill="none">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d9a8"/><stop offset=".48" stop-color="#b7834d"/><stop offset="1" stop-color="#f4dfb8"/></linearGradient>
+ <pattern id="bead" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="2.2" fill="#e9c995"/></pattern>
+</defs>
+<g stroke="url(#gold)" stroke-width="2" opacity=".94">
+ <path d="M30 970V240Q30 44 720 34Q1410 44 1410 240V970" stroke-width="3"/>
+ <path d="M48 970V244Q48 64 720 56Q1392 64 1392 244V970" opacity=".65"/>
+ <path d="M75 970V250Q75 92 720 82Q1365 92 1365 250V970" opacity=".42"/>
+ <path d="M30 246h1380M48 266h1344M75 290h1290" opacity=".75"/>
+ <path d="M90 970V310h70v-35h44v35h42v-48h42v48h44v-35h44v35h50v660M1350 970V310h-70v-35h-44v35h-42v-48h-42v48h-44v-35h-44v35h-50v660" opacity=".75"/>
+ <path d="M90 340h386M964 340h386M90 360h386M964 360h386"/>
+ <path d="M90 970h1260M110 950h1220" stroke-width="3"/>
+ <path d="M110 970V420q0-50 45-50t45 50v550M1290 970V420q0-50-45-50t-45 50v550" stroke-width="3"/>
+ <path d="M130 970V455q0-25 25-25t25 25v515M1310 970V455q0-25-25-25t-25 25v515"/>
+ <path d="M180 970V520h110v-24h60v24h110v450M1260 970V520h-110v-24h-60v24h-110v450" opacity=".7"/>
+ <path d="M720 90l-24 32 24 32 24-32-24-32zM680 122h80M720 160v90"/>
+ <path d="M670 250q50-72 100 0M650 250q70-105 140 0M630 250q90-138 180 0"/>
+ <path d="M610 252q110 125 220 0" opacity=".8"/>
+ <path d="M680 280q40 65 80 0M695 285q25 42 50 0"/>
+</g>
+<g fill="url(#gold)" opacity=".92">
+ <path d="M720 176c-20 26-20 40 0 56 20-16 20-30 0-56z"/>
+ <circle cx="720" cy="250" r="6"/>
+ <path d="M78 270q28-34 56 0-28 34-56 0M1306 270q28-34 56 0-28 34-56 0"/>
+ <path d="M90 405q28-48 56 0-28 48-56 0M1294 405q28-48 56 0-28 48-56 0"/>
+</g>
+<g stroke="#e9c995" stroke-width="2" opacity=".7">
+ <path d="M260 34v80m-16-58q16-24 32 0-16 24-32 0M1180 34v80m-16-58q16-24 32 0-16 24-32 0"/>
+ <path d="M360 54v88m-14-44q14-20 28 0-14 20-28 0M1080 54v88m-14-44q14-20 28 0-14 20-28 0"/>
+ <path d="M520 38v64m-12-32q12-18 24 0-12 18-24 0M920 38v64m-12-32q12-18 24 0-12 18-24 0"/>
+</g>
+</svg>
