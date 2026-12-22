@@ -755,3 +755,87 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width: 360px) {
   .gallery-grid { column-count: 1; }
 }
+
+
+/* ── ILLUSTRATED SOUTH INDIAN INVITATION ART DIRECTION ── */
+:root{
+ --paper:#f8efe3;--paper-light:#fff8ef;--terracotta:#a96048;
+ --temple-red:#874b42;--antique:#b18456;--ink:#49352f;
+}
+body{background:var(--paper);color:var(--ink)}
+.story-section,.countdown-section,.gallery-section,.wish-wall-section,.letter-section{
+ background-color:var(--paper);
+ background-image:radial-gradient(ellipse at 12% 18%,rgba(197,151,111,.10),transparent 34%),radial-gradient(ellipse at 88% 78%,rgba(197,151,111,.08),transparent 38%);
+}
+.story-section,.countdown-section,.gallery-section,.wish-wall-section,.letter-section{
+ border-top:1px solid rgba(169,111,76,.18);border-bottom:1px solid rgba(169,111,76,.18);
+}
+.story-section:before,.countdown-section:before,.gallery-section:before,.wish-wall-section:before,.letter-section:before{
+ content:"";position:absolute;inset:14px;pointer-events:none;border:1px solid rgba(169,111,76,.25);z-index:0;
+}
+.story-section>* ,.countdown-section>* ,.gallery-section>* ,.wish-wall-section>* ,.letter-section>*{position:relative;z-index:1}
+.section-label{color:var(--terracotta);letter-spacing:.26em}
+h1,h2,h3,.story-heading h2,.countdown-section h2,.gallery-heading h2,.game-heading h2,.wish-wall-heading h2,.quest-heading h2,.letter-heading h2{
+ font-family:var(--wedding-serif);font-weight:400;color:var(--ink)
+}
+.wedding-nav{background:rgba(255,248,239,.96);border-bottom:1px solid rgba(169,111,76,.35)}
+.wedding-nav:after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:5px;background:linear-gradient(90deg,transparent,#b18456 20%,#ead2b4 50%,#b18456 80%,transparent);opacity:.6}
+.wedding-nav a{color:#805d4d}
+.wedding-nav .nav-monogram{color:var(--temple-red)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#5a3932}
+.hero:before{inset:24px;border:1px solid #e0bd91;outline:1px solid rgba(224,189,145,.28);outline-offset:6px}
+.hero:after{content:"✥";font-size:26px;color:#e7c69a;bottom:34px}
+.hero .eyebrow{color:#f6e4cf;border:0;font-size:10px;letter-spacing:.3em}
+.hero h1{font-size:clamp(52px,8vw,108px);line-height:1.02;max-width:900px}
+.hero .explore-link{border:1px solid #e0bd91;background:rgba(255,248,239,.12);color:#fff4e4;letter-spacing:.24em}
+.hero .explore-link:hover{background:#e0bd91;color:#49352f}
+.story-section{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr);align-items:center;gap:clamp(34px,6vw,90px);padding:clamp(70px,9vw,120px) clamp(7%,9vw,12%)}
+.story-heading h2{font-size:clamp(42px,5.4vw,72px);line-height:1.04}
+.story-image{width:100%;max-width:760px;margin-inline:auto;padding:10px;border:1px solid #bd956c;background:#fff8ef;box-shadow:0 16px 38px rgba(89,56,39,.13)}
+.story-image:before{content:"";position:absolute;inset:-7px;border:1px solid rgba(177,132,86,.45);pointer-events:none}
+.story-image:after{display:none}
+.story-image img{display:block;width:100%;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center!important;box-shadow:none}
+.countdown-section{min-height:unset;padding:clamp(78px,9vw,120px) 6%;text-align:center;background-color:#f4e4d6}
+.countdown-section:after{font-size:70px}
+.countdown-section:before{font-size:70px}
+.countdown-section h2{font-size:clamp(42px,5.7vw,72px)}
+.countdown-grid{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(10px,2vw,22px);margin-top:38px}
+.countdown-item{min-width:112px;padding:16px 18px 13px;border:1px solid #c6a078;background:rgba(255,249,241,.68);box-shadow:inset 0 0 0 4px rgba(255,255,255,.42)}
+.countdown-item span{font-family:var(--wedding-serif);color:#8c5048}
+.gallery-section{padding:clamp(75px,9vw,118px) clamp(5%,7vw,9%)}
+.gallery-heading{text-align:center;margin-bottom:38px}
+.gallery-heading h2{font-size:clamp(44px,5.5vw,72px)}
+.gallery-heading:after{content:"";display:block;width:min(100%,780px);height:42px;margin:20px auto 0;background:url("Images/invitation-ornament.svg") center/contain no-repeat}
+.gallery-feature{align-items:center}
+.gallery-feature-image{padding:9px;border:1px solid #bd956c;background:#fff8ef}
+.gallery-feature-image img{height:auto!important;max-height:none!important;object-fit:contain!important}
+.gallery-grid{column-count:3;column-gap:16px}
+.gallery-item,.gallery-item.gallery-wide{padding:7px;border:1px solid rgba(177,132,86,.48);background:#fff8ef;box-shadow:0 8px 24px rgba(89,56,39,.08)}
+.gallery-item img{height:auto!important;max-height:none!important;object-fit:contain!important}
+.game-section{background:#75483e;background-image:radial-gradient(ellipse at 50% 0%,rgba(229,193,151,.2),transparent 52%)}
+.game-heading h2{color:#fff4e5}
+.game-card{border:1px solid #d6b184;border-radius:0;background:#f8efe3;color:#49352f}
+.game-card:before{color:#9c6949}
+#game-question{color:#49352f}
+.game-choice{border-color:#b18456;color:#75483e}
+.game-choice:hover:not(:disabled){background:#ead4b9!important;color:#49352f!important}
+#game-feedback{color:#8b5744}
+.quiz-leaderboard{background:rgba(255,248,239,.12);border:1px solid rgba(230,199,160,.5)}
+.quiz-leaderboard h3,.quiz-leaderboard p,.quiz-score-grid span{color:#fff1df}
+.wish-wall-section{background-color:#f4e6d9}
+.wish-form{border:1px solid #c39a70;background:#fff8ef;box-shadow:0 14px 38px rgba(89,56,39,.10)}
+.wish-card{background:linear-gradient(135deg,#fffaf2,#f8ecdd);border:1px solid #d2b38e;border-radius:0 12px 0 0}
+.wish-card p{font-family:var(--wedding-serif);font-style:italic;color:#6e5144}
+.wedding-quest-section{background:#6b423b;background-image:radial-gradient(ellipse at 50% 0%,rgba(214,177,132,.16),transparent 55%)}
+.arcade-machine{border-radius:2px;background:linear-gradient(145deg,#d5b184,#8b5748 48%,#d5b184)}
+.letter-section{background-color:#f8efe3}
+.scrapbook{border:1px solid #c39a70;background:#fff8ef}
+@media(max-width:760px){
+ .story-section{grid-template-columns:1fr;padding:68px 7%;gap:34px}
+ .story-heading{text-align:center}
+ .story-image{max-width:100%}
+ .gallery-grid{column-count:2}
+ .countdown-grid{gap:9px}
+ .countdown-item{min-width:calc(25% - 12px);padding:12px 5px}
+}
+@media(max-width:420px){.gallery-grid{column-count:2}.hero h1{font-size:clamp(44px,12vw,60px)}}
