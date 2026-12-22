@@ -4,12 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wedding Celebration</title>
+    <title>Vaishnavi &amp; Sandeep | The Wedding Celebration</title>
+    <meta name="description" content="Celebrate the wedding of Vaishnavi and Sandeep on 31 December 2026. A collection of memories, wishes and wedding adventures.">
+    <meta name="theme-color" content="#fffaf3">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="luxury.css">
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
+<a class="skip-link" href="#story">Skip to the celebration</a>
 <nav class="wedding-nav" aria-label="Wedding navigation">
   <a href="#story">Our Story</a>
   <a href="#gallery">Memories</a>
@@ -27,6 +30,8 @@
         src="Images/hero.jpg"
         alt="Vaishnavi and Sandeep"
         class="hero-photo"
+        fetchpriority="high"
+        decoding="async"
     >
 
     <h1>Vaishnavi & Sandeep</h1>
@@ -51,7 +56,7 @@
 
     <div class="story-image">
         <img src="Images/DSC_4532-Edit.jpg"
-             alt="Vaishnavi and Sandeep">
+             alt="Vaishnavi and Sandeep" loading="lazy" decoding="async">
     </div>
 
 </section>
@@ -107,7 +112,7 @@
 
     <div class="gallery-feature-image">
         <img src="Images/DSC_4826-Edit.jpg"
-             alt="Vaishnavi and Sandeep together">
+             alt="Vaishnavi and Sandeep together" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-feature-copy">
@@ -139,59 +144,59 @@
     
 
     <div class="gallery-item">
-        <img src="Images/DSC_4532-Edit.jpg" alt="A candid wedding moment">
+        <img src="Images/DSC_4532-Edit.jpg" alt="A candid wedding moment" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_9074.jpg" alt="A wedding celebration memory">
+        <img src="Images/DSC_9074.jpg" alt="A wedding celebration memory" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item gallery-wide">
-        <img src="Images/hero.jpg" alt="The wedding celebration">
+        <img src="Images/hero.jpg" alt="The wedding celebration" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_5016.jpg" alt="A special celebration moment">
+        <img src="Images/DSC_5016.jpg" alt="A special celebration moment" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_8383.jpg" alt="Wedding festivities">
+        <img src="Images/DSC_8383.jpg" alt="Wedding festivities" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_8415.jpg" alt="Family celebration">
+        <img src="Images/DSC_8415.jpg" alt="Family celebration" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_8457.jpg" alt="A joyful wedding memory">
+        <img src="Images/DSC_8457.jpg" alt="A joyful wedding memory" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_9237.jpg" alt="A candid celebration photograph">
+        <img src="Images/DSC_9237.jpg" alt="A candid celebration photograph" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/DSC_9593.jpg" alt="Wedding festivities">
+        <img src="Images/DSC_9593.jpg" alt="Wedding festivities" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/TRN_2399.jpg" alt="A family wedding moment">
+        <img src="Images/TRN_2399.jpg" alt="A family wedding moment" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/TRN_2664.jpg" alt="A gathering with family and friends">
+        <img src="Images/TRN_2664.jpg" alt="A gathering with family and friends" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/TRN_2684.jpg" alt="A traditional celebration">
+        <img src="Images/TRN_2684.jpg" alt="A traditional celebration" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/TRN_3700.jpg" alt="A special family memory">
+        <img src="Images/TRN_3700.jpg" alt="A special family memory" loading="lazy" decoding="async">
     </div>
 
     <div class="gallery-item">
-        <img src="Images/TRN_3918 (1).jpg" alt="A wedding celebration">
+        <img src="Images/TRN_3918 (1).jpg" alt="A wedding celebration" loading="lazy" decoding="async">
     </div>
 
 </div>
@@ -353,7 +358,7 @@
 
     <div class="scrapbook">
         <div class="scrapbook-photo">
-            <img src="Images/cousins.jpeg" alt="The six cousins, growing up together">
+            <img src="Images/cousins.jpeg" alt="The six cousins, growing up together" loading="lazy" decoding="async">
             <p>THE ORIGINAL SIX ✦</p>
         </div>
 
@@ -389,7 +394,7 @@
 
     <button class="lightbox-prev" aria-label="Previous photo">&#10094;</button>
 
-    <img id="lightbox-image" src="" alt="Enlarged wedding photograph">
+    <img id="lightbox-image" src="" alt="Enlarged wedding photograph" loading="lazy" decoding="async">
 
     <button class="lightbox-next" aria-label="Next photo">&#10095;</button>
 </div>
