@@ -280,7 +280,6 @@
         <div id="wishes-list"></div>
     </div>
 </section>
-</section>
 <section id="wedding-quest" class="wedding-quest-section">
 
     <div class="quest-heading">
@@ -723,7 +722,7 @@ async function loadWishes() {
     const { data, error } = await weddingSupabase
         .from("wishes")
         .select("*")
-        .order("created_at", { ascending: false });
+        .order("created_at", { ascending: true });
 
     if (error) {
         wishFeedback.textContent = "Could not load wishes. Please refresh.";
@@ -742,7 +741,19 @@ async function loadWishes() {
         const message = document.createElement("p");
         message.textContent = wish.message;
 
-        card.append(name, message);
+        const date = document.createElement("time");
+        date.className = "wish-date";
+        date.dateTime = wish.created_at;
+        const parsedDate = new Date(wish.created_at);
+        date.textContent = Number.isNaN(parsedDate.getTime())
+            ? ""
+            : new Intl.DateTimeFormat("en-IN", {
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            }).format(parsedDate);
+
+        card.append(name, message, date);
         wishesList.appendChild(card);
     });
 }
