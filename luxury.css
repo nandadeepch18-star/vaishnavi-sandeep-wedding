@@ -493,3 +493,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Chronological guestbook date */
+.wish-date {
+  display: block;
+  margin-top: 14px;
+  color: var(--wedding-gold);
+  font: 600 8px var(--wedding-sans);
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
