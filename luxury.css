@@ -839,3 +839,31 @@ h1,h2,h3,.story-heading h2,.countdown-section h2,.gallery-heading h2,.game-headi
  .countdown-item{min-width:calc(25% - 12px);padding:12px 5px}
 }
 @media(max-width:420px){.gallery-grid{column-count:2}.hero h1{font-size:clamp(44px,12vw,60px)}}
+
+/* Illustrated temple centrepiece and page-turn reveals */
+.countdown-section:after{
+ content:"";position:absolute;left:50%;right:auto;bottom:0;top:auto;
+ width:min(230px,38vw);height:270px;transform:translateX(-50%);
+ background:url("Images/temple-gopuram.svg") center bottom/contain no-repeat;
+ opacity:.22;pointer-events:none;font-size:0;
+}
+.countdown-section:before{
+ content:"";position:absolute;inset:0 0 auto;height:66px;
+ background:url("Images/invitation-ornament.svg") center/ min(100%,1100px) 66px no-repeat;
+ border:0;opacity:.72;pointer-events:none;
+}
+.gallery-heading:after{height:54px}
+@keyframes invitationReveal{
+ from{opacity:0;transform:translateY(24px)}
+ to{opacity:1;transform:translateY(0)}
+}
+@supports(animation-timeline:view()){
+ .story-heading,.story-image,.countdown-section>* ,.gallery-heading,.gallery-feature,.gallery-item,.game-heading,.game-card,.wish-wall-heading,.wish-form,.wish-card,.quest-heading,.arcade-machine,.letter-heading,.scrapbook{
+  animation:invitationReveal linear both;
+  animation-timeline:view();
+  animation-range:entry 0% entry 34%;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ .story-heading,.story-image,.countdown-section>* ,.gallery-heading,.gallery-feature,.gallery-item,.game-heading,.game-card,.wish-wall-heading,.wish-form,.wish-card,.quest-heading,.arcade-machine,.letter-heading,.scrapbook{animation:none!important}
+}
