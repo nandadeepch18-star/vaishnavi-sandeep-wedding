@@ -2293,3 +2293,89 @@ button { -webkit-tap-highlight-color: transparent; }
     .quest-stats span { font-size: 8px; letter-spacing: 1px; }
     .quest-stats strong { font-size: 34px; }
 }
+
+/* FINAL HERO LAYOUT FIX — keep the photograph behind the text */
+.hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: clamp(48px, 8vh, 88px) 24px;
+    overflow: hidden;
+    text-align: center;
+    background: #2d2422;
+}
+
+.hero-photo {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center 44% !important;
+    filter: brightness(.58) saturate(.82) !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    z-index: -2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(
+        180deg,
+        rgba(20, 15, 15, .16) 0%,
+        rgba(20, 15, 15, .08) 42%,
+        rgba(20, 15, 15, .34) 100%
+    );
+}
+
+.hero > :not(.hero-photo) {
+    position: relative;
+    z-index: 2;
+}
+
+.hero .eyebrow,
+.hero h1,
+.hero .wedding-date,
+.hero .explore-link {
+    color: #fffaf3;
+}
+
+.hero h1 {
+    max-width: min(1100px, 94vw);
+    font-size: clamp(48px, 8.2vw, 104px);
+    line-height: .98;
+    margin: 12px 0;
+}
+
+.hero .wedding-date {
+    color: #f0d8b4;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 100svh;
+        padding: 48px 20px;
+    }
+
+    .hero-photo {
+        object-position: center 42% !important;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 11vw, 64px);
+    }
+}
